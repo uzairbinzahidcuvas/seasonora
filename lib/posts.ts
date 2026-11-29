@@ -93,6 +93,305 @@ const P = (o: Post) => o;
 
 export const POSTS: Post[] = [
   P({
+  P(
+  {
+    "bannerTitle": "Secret Santa Gift Ideas",
+    "category": "holidays",
+    "date": "2026-11-29",
+    "excerpt": "Secret Santa gift ideas that actually get used: 25 easy gifts under $25 for coworkers, friends and family, plus the simple rules that keep the exchange fun.",
+    "faqs": [
+      {
+        "a": "A useful little luxury in the $15 to $25 range \u2014 a big tub of flaky finishing salt, a compact s'mores maker, a nice pair of waffle socks, a fancy hot chocolate kit or a small succulent in a pretty pot. The gifts people fight over are things they'd love to own but would never buy for themselves. Skip gag gifts for coworkers and anything with a size on it.",
+        "q": "What is a good secret santa gift under $25?"
+      },
+      {
+        "a": "Everyone draws one name and buys one gift for that person, usually anonymously, with a set budget \u2014 most groups pick $20 or $25. You keep the name secret until the exchange, then gifts are handed out and opened together. In a white elephant or Yankee swap, everyone brings one wrapped gift instead, and players can steal gifts that are already open. Agree on the budget, the date and the rules before anyone shops.",
+        "q": "What are the rules for Secret Santa?"
+      },
+      {
+        "a": "In Secret Santa you buy for one specific person whose name you drew, so you can make it a bit personal. In a White Elephant swap, everyone brings one wrapped gift and players take turns opening a new gift or stealing one that's already open \u2014 the gift has to appeal to the whole room, not one person. Secret Santa is about thoughtfulness; White Elephant is about steal-worthiness.",
+        "q": "What is the difference between Secret Santa and White Elephant?"
+      },
+      {
+        "a": "Most groups set $20 or $25, and that's the honest answer for most offices and friend groups. Under $10 works if everyone agrees \u2014 a nice candle, a jar of good jam or a bag of fancy coffee still feels generous. The number matters less than everyone spending about the same, so set the cap early and stick to it. Spending $40 when the cap is $20 makes everyone else feel cheap.",
+        "q": "How much should you spend on a Secret Santa gift?"
+      }
+    ],
+    "from": "#E3A72F",
+    "hero": {
+      "alt": "Hands tying a red ribbon on a wrapped Christmas gift with warm fairy lights glowing nearby",
+      "src": "/img/a49-hero"
+    },
+    "images": [
+      {
+        "after": 2,
+        "img": {
+          "alt": "Stack of wrapped Christmas gifts in red and gold paper in front of a decorated Christmas tree",
+          "caption": "A stack of wrapped gifts by the tree \u2014 the $15 to $25 range is where the gifts people fight over live.",
+          "src": "/img/a49-a"
+        }
+      },
+      {
+        "after": 4,
+        "img": {
+          "alt": "Hands tying a red-and-white striped bow on a kraft paper Christmas gift",
+          "caption": "Tying the bow by hand \u2014 a little wrapping effort makes even a $10 gift feel like it cost twice as much.",
+          "src": "/img/a49-b"
+        }
+      },
+      {
+        "after": 6,
+        "img": {
+          "alt": "Sunlit pile of wrapped Christmas gifts with ribbons and small chocolate Santas",
+          "caption": "The pile on party day \u2014 gifts in, names drawn, stealing allowed.",
+          "src": "/img/a49-c"
+        }
+      }
+    ],
+    "intro": "Secret Santa gift ideas are easy to get wrong. You draw a name, stare at it for a week, then panic-buy a candle nobody wants. We've all been there \u2014 and we've all opened a gift that went straight to the back of a drawer. The good news is that a great Secret Santa gift isn't about spending more. It's about picking something useful, a little bit special, and easy to enjoy the same week. This guide has 25 secret santa gift ideas under $25, split by budget and by who you're buying for, plus the simple rules that keep the whole exchange fun instead of awkward.",
+    "motif": "star",
+    "readTime": 10,
+    "sections": [
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A good Secret Santa gift passes three tests. First, anyone in the room would be happy to take it home. Second, it gets used within a week \u2014 eaten, drunk, worn or played with. Third, it looks like you thought about it for more than five minutes. That's it. You don't need to know the person well; you need a gift that works for almost anyone."
+          },
+          {
+            "t": "p",
+            "text": "The gifts that fail are almost always the same: a novelty mug, a discount-aisle bath set, or something so personal it only fits one person. Last year in our office swap, the gift everyone fought over was a $20 tub of flaky sea salt. The one nobody wanted was a singing fish. Useful wins, every time."
+          },
+          {
+            "t": "h3",
+            "text": "Secret Santa vs White Elephant: what's the difference?"
+          },
+          {
+            "items": [
+              "Secret Santa: you draw one name and buy for that person, usually anonymously",
+              "White Elephant (also called Yankee Swap or Dirty Santa): everyone brings one wrapped gift, and players can steal gifts that are already open",
+              "Secret Santa rewards thoughtfulness \u2014 a small detail about the person goes a long way",
+              "White Elephant rewards steal-worthiness \u2014 the gift has to appeal to the whole room"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "If your group plays White Elephant, buy for the room. If it's Secret Santa, buy for the name you drew \u2014 and if you barely know them, pick from the lists below and you'll still land it."
+          }
+        ],
+        "heading": "Secret Santa Gift Ideas That Actually Get Used"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A $10 cap sounds tight, but it's the most common budget for big offices and school groups \u2014 and it's plenty if you pick something consumable. Food, drink and small comforts beat gadgets at this price every time, because a $10 gadget feels cheap and a $10 treat feels generous."
+          },
+          {
+            "t": "h3",
+            "text": "Best secret santa gifts under $10 that don't look cheap"
+          },
+          {
+            "items": [
+              "A bag of fancy coffee beans from a local roaster \u2014 about $9, and it gets used every morning",
+              "A jar of salted caramel sauce or good jam \u2014 $7 to $9, with a ribbon tied round the lid",
+              "A scented candle in a small tin \u2014 $8, pick pine, cinnamon or vanilla for December",
+              "A box of artisan chocolate truffles \u2014 $9 for a box of six, and nobody regifts chocolate",
+              "A pair of thick, cozy socks \u2014 $8 to $10, the gift every adult secretly wants",
+              "A small succulent in a terracotta pot \u2014 $7, hard to kill and looks great on a desk"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "Wrap it well and the price disappears. Brown kraft paper, a sprig of pine and a handwritten tag turn a $9 jar of jam into a gift that looks like it cost twice as much. Presentation is half the gift at this budget \u2014 and it's free."
+          }
+        ],
+        "heading": "Secret Santa Gift Ideas Under $10"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "If your group set a $25 cap, this is the sweet spot \u2014 and it's where the best secret santa gift ideas live. At $15 to $25 you can buy a proper little luxury: the nice version of something ordinary that people love but never buy for themselves. These are the gifts that get stolen in a White Elephant swap."
+          },
+          {
+            "t": "h3",
+            "text": "The $15 to $25 sweet spot"
+          },
+          {
+            "items": [
+              "A big tub of flaky finishing salt \u2014 about $20, the white elephant gift that gets stolen first",
+              "A compact tabletop s'mores maker \u2014 $35 at some shops, but smaller kits run $22 to $25",
+              "A pair of Barefoot Dreams-style waffle socks \u2014 $23, soft enough to make the whole room jealous",
+              "A fancy hot chocolate kit with a good mug \u2014 $18 to $24, pair a quality mix with a nice mug",
+              "A tinned fish set or a gourmet snack sampler \u2014 $20 to $25, the foodie gift that starts conversations",
+              "A small bottle of good olive oil with a wooden pour spout \u2014 $22, a hostess gift that doubles as a swap gift"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "h3",
+            "text": "Gifts that get stolen in a white elephant swap"
+          },
+          {
+            "items": [
+              "Anything edible and shareable \u2014 a box of big bakery cookies, a tin of pralines, a cheese board kit",
+              "A cozy throw blanket \u2014 $24 for a soft one, and it gets fought over in every office",
+              "A party card or board game \u2014 $20, and it often gets played the same night",
+              "A good insulated tumbler \u2014 $22, useful in the car, at the desk and at the gym"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "The rule for this range is simple: buy the nicest version of an everyday thing. A $20 tub of salt beats a $20 gadget nobody asked for, because the salt gets used and the gadget gets donated in January."
+          }
+        ],
+        "heading": "Secret Santa Gift Ideas Under $25"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Secret santa gifts for coworkers are the hardest to buy, because you need something that feels personal without crossing any lines. No perfume, no alcohol unless you know it's welcome, nothing with a size, and nothing that reads as a joke about the person. The safe zone is food, drink, desk comforts and small luxuries \u2014 things anyone would enjoy, whatever their taste."
+          },
+          {
+            "t": "h3",
+            "text": "Office-safe picks that still feel personal"
+          },
+          {
+            "items": [
+              "Chili crisp or a hot sauce set \u2014 $13 to $18, perfect for the coworker who brings their own bottle to lunch",
+              "An initial mug or a nice juice glass \u2014 $16, personal without being too personal",
+              "A small desk plant with a pretty pot \u2014 $15, it brightens a desk for months",
+              "A leather card case \u2014 $25, slim, useful, and it looks far more expensive than it is",
+              "A gourmet spread trio \u2014 $24, pistachio cream, hazelnut spread and caramel in one box",
+              "A quality notebook and pen set \u2014 $20, the quiet favourite of every office swap"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "If you know one real detail about the person \u2014 they drink tea, they bake, they run \u2014 use it. A $15 bag of loose-leaf tea for the tea drinker beats a $25 generic gift every time. One true detail is worth more than a bigger budget."
+          }
+        ],
+        "heading": "Secret Santa Gifts for Coworkers"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Buying for friends and family is easier, because you actually know them \u2014 and it's also where people overthink it. You don't need the perfect gift. You need one that shows you paid attention for about thirty seconds. A funny gift works if the person has a sense of humour about themselves; a thoughtful gift works for everyone."
+          },
+          {
+            "t": "h3",
+            "text": "Funny secret santa gifts that actually land"
+          },
+          {
+            "items": [
+              "A rude terracotta plant gnome \u2014 $18, funny on the desk and it holds a real plant",
+              "Boozy gummies or a hangover kit \u2014 $15 to $20, only for the friend who'll laugh",
+              "A paint-by-numbers set \u2014 $22, the gift for the friend who needs to switch off",
+              "A hot sauce set ranked mild to wild \u2014 $20, with a dare attached"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "h3",
+            "text": "Thoughtful picks for the people you know well"
+          },
+          {
+            "items": [
+              "A succulent gift box \u2014 $25, for the plant person who has run out of windowsills",
+              "A cast iron fondue set \u2014 $40 if your group cap allows it, the gift that gets used all winter",
+              "A flight or hotel gift card \u2014 from $25, for the friend who is always planning a trip",
+              "A handmade touch \u2014 bake a dozen cookies, wrap them in a tin, add a card; it costs $8 and means more than most $25 gifts"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "For family swaps, the handmade add-on is the cheat code. A store-bought gift with a small homemade extra \u2014 a jar of your jam, a bag of your cookies, a handwritten card \u2014 turns an ordinary pick into the one people remember."
+          }
+        ],
+        "heading": "Secret Santa Gift Ideas for Friends and Family"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Gift card presentation ideas are having a moment \u2014 searches are up 620% this year, because everyone knows a gift card can feel like a last resort. It doesn't have to. A gift card inside a little scene, with a note and a small treat attached, reads as thoughtful, not lazy."
+          },
+          {
+            "t": "h3",
+            "text": "5 ways to dress up a gift card"
+          },
+          {
+            "items": [
+              "Tuck it into a small box with a bag of the shop's best coffee or chocolate \u2014 the card is the gift, the treat is the hello",
+              "Fold it into a handmade holder \u2014 a paper pocket, a mini envelope, a folded card with a ribbon",
+              "Pair it with a $5 add-on that matches the shop: a candle for a home store card, a cookie for a coffee shop card",
+              "Write a one-line note on the card itself \u2014 'for your next slow Saturday' beats a blank envelope",
+              "Hide it inside a small stocking or a mason jar layered with candy \u2014 the unwrapping is half the fun"
+            ],
+            "t": "ol"
+          },
+          {
+            "t": "p",
+            "text": "Spend five minutes on the wrapping and the card stops looking like a cop-out. A $25 coffee shop card in a jar of candy canes with a handwritten tag feels like a real gift \u2014 because it is one."
+          }
+        ],
+        "heading": "Gift Card Presentation Ideas That Feel Like Real Gifts"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The best secret santa gift ideas in the world won't save a swap with no rules. Set the budget, draw names early, and agree on the steal rules before the party \u2014 then the night runs itself. Most of the awkward moments in a gift exchange come from one person not knowing the rules, not from a bad gift."
+          },
+          {
+            "t": "h3",
+            "text": "The budget, the draw and the freeze rule"
+          },
+          {
+            "items": [
+              "Set the budget early \u2014 $20 or $25 works for most groups \u2014 and make it a hard cap, not a suggestion",
+              "Draw names at least two weeks before the exchange, so nobody panic-buys the night before",
+              "Agree on steals: most groups allow three steals per gift, then the gift is frozen",
+              "One freeze rule keeps it fair \u2014 after three steals, the gift stays with whoever holds it",
+              "Anonymous until the reveal \u2014 keep the name secret, and sign the tag with a clue instead of your name",
+              "Have a spare gift ready \u2014 a $15 candle or a box of chocolates, in case someone forgets"
+            ],
+            "t": "ol"
+          },
+          {
+            "t": "h3",
+            "text": "A simple timeline that works"
+          },
+          {
+            "items": [
+              "Two weeks before: draw names, set the budget, share the date",
+              "One week before: send a gentle reminder and a short wishlist prompt",
+              "Day before: confirm who's coming and wrap the spare gift",
+              "Party day: gifts in a pile, numbers drawn from a hat, music on, stealing allowed"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "Keep it light. The point of a Secret Santa swap is the hour in the room together \u2014 the laughing, the stealing, the terrible wrapping jobs. The gift is just the excuse."
+          }
+        ],
+        "heading": "Secret Santa Rules That Keep the Exchange Fun"
+      }
+    ],
+    "slug": "secret-santa-gift-ideas",
+    "subcategory": "Christmas",
+    "title": "Secret Santa Gift Ideas 2026: 25 Easy Gifts Under $25 for Coworkers, Friends & Family",
+    "to": "#B95E14"
+  }),
 
   "bannerTitle": "Easter Bunny Treat Bags",
   "category": "diy-crafts",
