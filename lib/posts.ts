@@ -94,6 +94,332 @@ const P = (o: Post) => o;
 export const POSTS: Post[] = [
   P({
 
+  "bannerTitle": "Slow Cozy Winter Mornings",
+  "category": "seasonal-living",
+  "date": "2026-11-29",
+  "excerpt": "Cozy winter morning routine: slow wake-ups, warm drinks, gentle stretches and a warm breakfast \u2014 turn dark, cold mornings into the best part of your day.",
+  "faqs": [
+    {
+      "a": "A slow, warm start to a cold day \u2014 usually a gentle wake-up, a hot drink, ten minutes of stretching, a warm breakfast and a few quiet minutes before work. The whole thing takes about an hour. The point is comfort, not productivity \u2014 pick the pieces that fit your life and repeat them.",
+      "q": "What is a cozy winter morning routine?"
+    },
+    {
+      "a": "About 45 to 60 minutes for the full version, but a 20-minute version works on busy days \u2014 a warm drink, a quick stretch and breakfast eaten sitting down. Wake up 30 minutes earlier than usual; two hours earlier is the reason most morning routines fail in the first week.",
+      "q": "How long should a cozy winter morning routine take?"
+    },
+    {
+      "a": "Cinnamon oatmeal is hard to beat \u2014 40 g of oats, 250 ml of milk, cinnamon and honey, ready in 10 minutes for about $0.80. If oats aren't your thing, buttered toast with a fried egg, or yogurt warmed for 20 seconds with honey and granola, both work. The rule is simple: warm, filling, and eaten sitting down.",
+      "q": "What is the best warm breakfast for a winter morning?"
+    },
+    {
+      "a": "Yes \u2014 it's built for workdays. The short version is a warm drink, five minutes of stretching and breakfast, all in about 25 minutes. Lay out your warm layer and set the mug out the night before, and the morning runs itself even when you're half asleep.",
+      "q": "Can I do a cozy winter morning routine on workdays?"
+    }
+  ],
+  "from": "#7FA653",
+  "hero": {
+    "alt": "Steaming white mug with a snowman design on a snowy windowsill in warm morning light, a cozy winter morning",
+    "src": "/img/a47-hero"
+  },
+  "images": [
+    {
+      "after": 2,
+      "img": {
+        "alt": "Hand holding a coffee mug with red knit socks up by a bright snowy window, a slow cozy winter morning",
+        "caption": "Coffee by the window, feet up, red socks on \u2014 the first ten minutes of the routine, before anything else needs doing.",
+        "src": "/img/a47-a"
+      }
+    },
+    {
+      "after": 4,
+      "img": {
+        "alt": "Bowl of cinnamon oatmeal topped with spiced apple chunks, walnuts and a spoonful of yogurt",
+        "caption": "Cinnamon oatmeal with spiced apple and walnuts \u2014 ten minutes, about $0.80, and it keeps you full till lunch.",
+        "src": "/img/a47-b"
+      }
+    },
+    {
+      "after": 6,
+      "img": {
+        "alt": "Open blank journal, lit candles and a floral teacup on a sunlit wooden corner table, a cozy winter morning corner",
+        "caption": "The morning corner: an open journal, a lit candle and a warm drink, all within reach of the armchair.",
+        "src": "/img/a47-c"
+      }
+    }
+  ],
+  "intro": "A cozy winter morning routine is the difference between dragging yourself out of bed and actually looking forward to the morning. Outside it's dark and cold, the floor is freezing, and the snooze button is calling your name. Inside, though, the kettle is on, a candle is lit, and the next hour belongs to you. That's the whole idea \u2014 you don't need to wake up at 5 am or buy a pile of new stuff. You need ten warm minutes, a drink you love, and a plan so simple you can do it half asleep. This guide walks through the routine we use on cold mornings, step by step, with real timings and prices.",
+  "motif": "leaf",
+  "readTime": 10,
+  "sections": [
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Winter mornings are hard for a simple reason: everything about them feels cold and dark. Your body wants to stay under the covers, and your brain agrees. A routine works because it removes the thinking \u2014 you just follow the same warm steps, and by the time the kettle boils, you're awake enough to enjoy it."
+        },
+        {
+          "t": "p",
+          "text": "We tried the strict version once \u2014 a 5 am alarm, a cold shower, half an hour of journaling. It lasted four days. The slow version has lasted three winters, because it asks for almost nothing and gives back a calm hour before the day starts."
+        },
+        {
+          "t": "h3",
+          "text": "What a slow winter morning actually looks like"
+        },
+        {
+          "items": [
+            "You wake up 30 minutes earlier, not two hours earlier",
+            "The first thing you touch is warm \u2014 a mug, a blanket, a hot shower",
+            "Your phone stays on silent until breakfast is done",
+            "One small thing feels good before work starts \u2014 a stretch, a page of reading, a slow coffee",
+            "The whole routine fits in about an hour, and half of it is just sitting with a warm drink"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "p",
+          "text": "That's it. No apps, no tracking, no perfect system. If your morning feels warmer and slower than yesterday's, the routine is working."
+        }
+      ],
+      "heading": "Why a Cozy Winter Morning Routine Works"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The first ten minutes set the tone for the whole morning. Get them wrong \u2014 phone in hand, cold feet on a cold floor \u2014 and the rest of the hour feels like a rush. Get them right and the rest takes care of itself."
+        },
+        {
+          "t": "h3",
+          "text": "A gentle wake-up that actually works"
+        },
+        {
+          "items": [
+            "Put your alarm across the room, or use a sunrise lamp \u2014 the light wakes you up before the sound does",
+            "Sit up and drink a glass of water from the bedside table \u2014 keep it there the night before",
+            "Pull on the warm layer you laid out last night \u2014 socks, a cardigan, a robe",
+            "Open the curtains, even if it's still dark \u2014 the cold air on your face helps more than coffee",
+            "Turn the kettle on before you do anything else"
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "p",
+          "text": "The trick is doing the same five things in the same order. After a week you stop thinking about them, and the morning stops feeling like a fight."
+        }
+      ],
+      "heading": "The First 10 Minutes of Your Cozy Winter Morning Routine"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A cozy winter morning routine lives or dies by the drink. It's the first warm thing you hold while your brain wakes up. Pick one you genuinely love \u2014 this is not the time for a drink you're trying to like."
+        },
+        {
+          "t": "h3",
+          "text": "Spiced tea, cocoa and coffee that taste like winter"
+        },
+        {
+          "items": [
+            "Spiced black tea with a cinnamon stick and a spoonful of honey \u2014 3 minutes, about $0.40 a cup",
+            "Hot cocoa made with whole milk, a pinch of salt and a dash of vanilla \u2014 5 minutes, about $0.60 a cup",
+            "Coffee with a spoonful of cocoa and a splash of oat milk \u2014 the cheap version of a mocha, 4 minutes",
+            "Warm lemon and ginger water \u2014 sliced ginger, hot water, half a lemon, a little honey",
+            "Golden milk \u2014 warm milk, half a teaspoon of turmeric, a pinch of black pepper and honey"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "The 5-minute spiced cocoa"
+        },
+        {
+          "items": [
+            "Warm 250 ml of whole milk in a small pan on medium heat \u2014 about 2 minutes",
+            "Stir in 2 tablespoons of cocoa powder and 1 tablespoon of sugar",
+            "Add a pinch of cinnamon and a tiny pinch of salt",
+            "Pour into a big mug and top with a spoonful of whipped cream if you have it",
+            "Sit down with it. Standing at the counter doesn't count."
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "p",
+          "text": "Make the drink first, then decide what comes next. The hardest part of a winter morning is the first five minutes \u2014 after that, you're already winning."
+        }
+      ],
+      "heading": "Warm Drinks That Start the Day Right"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Winter mornings make everyone stiff \u2014 the heating hasn't kicked in and a workout feels like a joke. You don't need one. You need ten minutes of moving slowly, just enough to get warm."
+        },
+        {
+          "t": "h3",
+          "text": "A 10-minute stretch that wakes you up"
+        },
+        {
+          "items": [
+            "Neck rolls \u2014 5 slow circles each way, shoulders down",
+            "Cat-cow on the floor \u2014 8 slow rounds, breathing out on the arch",
+            "Standing forward fold \u2014 let your arms hang for 30 seconds",
+            "A slow squat hold \u2014 feet wide, 30 seconds, hands on your knees",
+            "Arms overhead, side bends \u2014 30 seconds each side",
+            "Walk around the house for 2 minutes while the kettle boils"
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "h3",
+          "text": "When it's too cold to go outside"
+        },
+        {
+          "items": [
+            "A 10-minute yoga video on your phone \u2014 there are hundreds, and any gentle one will do",
+            "Stretching on a rug by the radiator instead of the cold floor",
+            "A hot shower first, then stretches in the warm bathroom",
+            "If you have stairs, two slow trips up and down count as movement"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "p",
+          "text": "Skip the movement on the days you really can't face it. The routine is supposed to make winter easier, not add another thing to feel bad about."
+        }
+      ],
+      "heading": "Gentle Movement for Cold, Stiff Mornings"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Cold cereal in a cold kitchen is nobody's idea of a good morning. Winter breakfasts should be warm, slow and eaten sitting down \u2014 even if that only lasts ten minutes. A warm breakfast also keeps you full till lunch."
+        },
+        {
+          "t": "h3",
+          "text": "Cinnamon oatmeal in 10 minutes"
+        },
+        {
+          "items": [
+            "40 g rolled oats (about half a cup)",
+            "250 ml whole milk, or half milk and half water",
+            "1 small apple, diced, or a handful of frozen berries",
+            "1 teaspoon cinnamon, 1 tablespoon honey",
+            "1 tablespoon peanut butter or a small handful of walnuts"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "The method"
+        },
+        {
+          "items": [
+            "Put the oats and milk in a small pan on medium heat",
+            "Stir for 5 minutes until thick \u2014 don't walk away, it catches fast",
+            "Stir in the cinnamon and the apple or berries",
+            "Pour into a bowl, drizzle with honey, add the peanut butter or walnuts",
+            "Eat it sitting down, phone in another room"
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "p",
+          "text": "That bowl costs about $0.80 and keeps you full for four hours. If oatmeal isn't your thing, buttered toast with a fried egg or yogurt warmed for 20 seconds with honey and granola will do \u2014 anything warm beats a cold bowl of cereal in January."
+        }
+      ],
+      "heading": "A Warm Winter Breakfast Worth Sitting Down For"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Winter air dries skin out fast \u2014 heated rooms, cold wind, hot showers. A short morning routine fixes most of it in five minutes, once the products sit in one small tray by the sink."
+        },
+        {
+          "t": "h3",
+          "text": "The three products that matter most"
+        },
+        {
+          "items": [
+            "A gentle cleanser \u2014 cream or oil-based, not foaming, so your skin doesn't feel tight after",
+            "A rich moisturizer \u2014 look for ceramides or shea butter on the label; a $8 drugstore tub works fine",
+            "Sunscreen \u2014 yes, even in winter, even when it's cloudy; SPF 30 on your face takes 30 seconds"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "What to skip in winter"
+        },
+        {
+          "items": [
+            "Harsh scrubs more than once a week \u2014 they strip the skin barrier and make dryness worse",
+            "Very hot showers \u2014 warm water, under 10 minutes, then moisturizer while your skin is still damp",
+            "Skipping lip balm \u2014 keep one by the bed and one in your coat pocket"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "p",
+          "text": "If you buy one thing this winter, make it the moisturizer. A good one costs less than a takeaway coffee a week and your skin will notice the difference in three days."
+        }
+      ],
+      "heading": "Winter Skincare in Five Minutes"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The last piece is a place \u2014 a corner of the room that belongs to the morning, a chair, a lamp, a blanket, so the routine has somewhere to happen. You don't need a new room or a big budget; ours is one armchair by the window."
+        },
+        {
+          "t": "h3",
+          "text": "The $30 corner that changes your mornings"
+        },
+        {
+          "items": [
+            "A soft throw blanket \u2014 $10 to $12 at a discount store, the heavier the better",
+            "A small lamp with a warm bulb \u2014 $8, and it beats the ceiling light every time",
+            "A big mug you actually like \u2014 $5, pick one that feels good in your hands",
+            "A candle in a winter scent \u2014 cinnamon, pine or vanilla, $5",
+            "A notebook and a pen \u2014 $3, for three lines of journaling or just a to-do list"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "A simple 60-minute routine to copy"
+        },
+        {
+          "items": [
+            "6:30 \u2014 wake up, water, warm layer, kettle on",
+            "6:40 \u2014 spiced tea or cocoa, sitting in your corner",
+            "6:50 \u2014 10 minutes of gentle stretching",
+            "7:00 \u2014 cinnamon oatmeal, eaten sitting down",
+            "7:15 \u2014 skincare, dressed, bag packed",
+            "7:30 \u2014 out the door, or at your desk with a warm drink"
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "p",
+          "text": "Shift the times to fit your life \u2014 the order matters more than the clock. Start with the drink and the corner, add the rest one week at a time, and by Christmas the morning will feel like yours again."
+        }
+      ],
+      "heading": "Build Your Own Cozy Winter Morning Corner"
+    }
+  ],
+  "slug": "cozy-winter-morning-routine",
+  "subcategory": "Winter Ideas",
+  "title": "Cozy Winter Morning Routine: Slow Mornings, Warm Drinks & Simple Self-Care for Cold Days",
+  "to": "#46682F"
+
+}),
+  P({
+
   "bannerTitle": "Pressed Flower Bookmarks DIY",
   "category": "diy-crafts",
   "date": "2026-11-29",
