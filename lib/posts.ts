@@ -94,6 +94,273 @@ const P = (o: Post) => o;
 export const POSTS: Post[] = [
   P({
 
+  "bannerTitle": "Easter Bunny Treat Bags",
+  "category": "diy-crafts",
+  "date": "2026-11-29",
+  "excerpt": "Easter bunny treat bags turn plain cotton drawstring bags into sweet handmade gifts with one bunny stencil and a little pastel fabric paint. Four easy steps, a handful of cheap supplies, and you have a bag that looks like it came from a boutique.",
+  "faqs": [
+    {
+      "a": "Yes — once the paint is fully dry and heat-set, the bags wash gently by hand or on a cold cycle. Turn the bag inside out, use a mild detergent, and skip the dryer so the paint stays soft and bright. The stencil design will fade a little over many washes, which is normal for fabric paint.",
+      "q": "Can I wash Easter bunny treat bags after stenciling?"
+    },
+    {
+      "a": "Fabric paint is the right choice for Easter bunny treat bags — it stays flexible on cotton and will not crack the way acrylic paint does. A stencil brush or a small sponge gives the cleanest result; dab the paint on rather than brushing it, so it does not seep under the stencil edges. Pastel pink, mint and lavender are the classic Easter palette.",
+      "q": "What paint works best for Easter bunny treat bags?"
+    },
+    {
+      "a": "Plan on two to four hours for the paint to feel dry to the touch, and a full 24 hours before you fill the bag or wash it. Drying time depends on how thick the paint layer is and how warm the room is — a sunny windowsill or a spot near a radiator speeds it up. If the paint feels cool or tacky, give it more time.",
+      "q": "How long do Easter bunny treat bags take to dry?"
+    },
+    {
+      "a": "Wrapped chocolates and foil eggs are the classic fill, but the bags work for almost anything small: jelly beans in little cellophane twists, a mini notepad and crayons for kids, a lip balm and a tea bag for a grown-up, or seed packets and a small plant tag for a gardener. Just keep the fill light — the bags are small, and a few pretty things beat a bag stuffed to bursting.",
+      "q": "What can I fill Easter bunny treat bags with besides candy?"
+    }
+  ],
+  "from": "#4E8FB8",
+  "hero": {
+    "alt": "Handmade white cotton Easter bunny treat bags with pastel pink and mint designs, wrapped chocolates, spring flowers and an Easter basket, bright editorial photograph",
+    "src": "/img/a48-hero"
+  },
+  "images": [
+    {
+      "after": 3,
+      "img": {
+        "alt": "Three handmade white cotton Easter bunny treat bags with pastel floral designs and ribbon bows in a wicker Easter basket with tulips and wrapped chocolate eggs",
+        "caption": "One stencil, three paint colours, three different bags — mix the designs up and every gift feels one of a kind.",
+        "src": "/img/a48-a"
+      }
+    },
+    {
+      "after": 5,
+      "img": {
+        "alt": "Finished white cotton Easter bunny treat bags tied with pastel ribbons arranged in a wicker basket with tulips, foil eggs and spring greenery",
+        "caption": "Finished bags in a basket with tulips and foil eggs — the whole display takes five minutes and looks like a shop window.",
+        "src": "/img/a48-b"
+      }
+    }
+  ],
+  "intro": "Easter bunny treat bags are the kind of project that makes you smile before you even start. You take a plain white cotton drawstring bag — the sort that costs a dollar or two — and with one bunny stencil and a little pastel fabric paint you turn it into a gift that looks like it came from a boutique. The whole thing takes about an hour, most of it drying time, and the result is a soft, pretty bag you can fill with wrapped chocolates, tuck into an Easter basket, or hand to a friend. We make a batch every year when the daffodils come out, and they end up as party favours, teacher gifts and little surprises. This guide walks you through it in four easy steps, plus styling ideas and small tricks that keep your bunny crisp.",
+  "motif": "snow",
+  "readTime": 9,
+  "sections": [
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Easter bunny treat bags work because they solve the one problem every Easter gift has: the wrapping is half the gift, and a plastic bag or a paper sack never looks like much. A small cotton bag with a painted bunny on it is a gift in itself — the person keeps the bag long after the chocolates are gone, and it costs you almost nothing to make. The stencil does the drawing for you, so the bunny comes out clean even if you have never painted on fabric."
+        },
+        {
+          "t": "h3",
+          "text": "Cheap, quick and easy to make in a batch"
+        },
+        {
+          "t": "p",
+          "text": "The other reason we love this project is how little it asks of you. There is no sewing, no glue gun and no special skill — if you can dab paint through a stencil, you can make these bags. The supplies cost a few dollars, the hands-on work takes about half an hour, and you can make five or six in one sitting."
+        },
+        {
+          "items": [
+            "Cost: about $6 to $10 for cotton bags, a bunny stencil and fabric paint — less if you already own the paint",
+            "Time: about 30 minutes of hands-on work, plus two to four hours drying",
+            "Skill level: true beginner — the stencil does the drawing, you just dab the paint on",
+            "Result: a soft cotton bag with a clean pastel bunny, ready to fill with treats and tie with a ribbon"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "p",
+          "text": "Best of all, each bag is a little bit different — a pink bunny here, a mint one there — and that is the point. When you give one away, people can tell you made it with your own hands."
+        }
+      ],
+      "heading": "Why Easter Bunny Treat Bags Work So Well"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Everything on this list fits in a small basket, and you may already have most of it at home. Lay it all out before you start, so the making flows without a hunt for a missing piece halfway through."
+        },
+        {
+          "t": "h3",
+          "text": "The materials list"
+        },
+        {
+          "items": [
+            "Small cotton drawstring bags — plain white or natural, about 5 by 7 inches works well for treats",
+            "Bunny stencil — a simple bunny silhouette, big enough to read clearly on the bag",
+            "Fabric paint in pastel shades — pink, mint and lavender are the classic Easter palette",
+            "Stencil brush or small sponge for dabbing the paint through the stencil",
+            "A piece of cardboard to slip inside each bag, so paint never soaks through to the back",
+            "Pastel ribbon — about 12 inches per bag — and wrapped treats to fill them with"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "p",
+          "text": "A quick note on the bags: plain cotton takes fabric paint best, so skip bags with a shiny coating or a heavy print. Wash and dry new bags first — the sizing on new cotton can stop paint from sticking — and iron them flat so the stencil sits smoothly."
+        }
+      ],
+      "heading": "What You Need for Easter Bunny Treat Bags"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "This is the prep step, and it decides how clean the finished bunny looks. A flat, smooth bag protected from paint bleed gives you a crisp design; a wrinkled one gives you a blurry one. Five minutes here saves you a ruined bag later."
+        },
+        {
+          "t": "h3",
+          "text": "Step 1: Slip cardboard inside the bag and place the stencil"
+        },
+        {
+          "items": [
+            "Cut a piece of cardboard to fit inside the bag, a little smaller than the bag itself, and slide it in",
+            "Smooth the front of the bag flat over the cardboard with your hand, so there are no wrinkles under the stencil",
+            "Place the bunny stencil in the centre of the bag, with a little more room at the top than the bottom — the design reads best slightly above centre",
+            "Hold the stencil down with your free hand, or tape the corners so it cannot shift while you paint"
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "p",
+          "text": "The cardboard does two jobs: it stops paint soaking through to the back, and it gives you a firm, flat surface to stencil on. Without it, the fabric bunches under the brush and the bunny's edges go wobbly. Making a batch? Move the same piece from bag to bag as you go."
+        }
+      ],
+      "heading": "Prep the Bag: Step 1 for Your Easter Bunny Treat Bags"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "This is the fun part — the moment the plain bag becomes a bunny bag. Work slowly and dab, never brush, and the bunny will come out with clean edges."
+        },
+        {
+          "t": "h3",
+          "text": "Step 2: Dab pastel fabric paint through the bunny stencil"
+        },
+        {
+          "items": [
+            "Load a little fabric paint onto the stencil brush or sponge, then dab most of it off on a spare piece of paper — a dry brush gives a cleaner edge than a loaded one",
+            "Dab the paint straight down through the stencil with a gentle up-and-down motion, working from the outside of the bunny shape towards the middle",
+            "Build the colour in two thin layers rather than one thick one, letting the first layer sit for a minute before the second",
+            "Use one colour for the bunny and a second for a small detail — a pink inner ear, a mint flower, or a tiny lavender bow",
+            "Lift the stencil straight up, slowly and evenly, so the paint does not smear at the edges"
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "p",
+          "text": "The secret to a clean stencil is a nearly dry brush. Too much paint seeps under the stencil and blurs the bunny's edges, and that is the one mistake that is hard to fix. If a little paint does bleed, leave it — a small smudge looks handmade, and wiping it usually makes it worse. Set the bag aside flat, stencil side up, until the paint feels dry."
+        }
+      ],
+      "heading": "Stencil the Bunny: Step 2 for Your Easter Bunny Treat Bags"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The painting is done — now the bag needs its finishing touches. Setting the paint, filling the bag and tying the ribbon take about ten minutes, and they turn a painted bag into a gift."
+        },
+        {
+          "t": "h3",
+          "text": "Step 3: Let the paint dry and set it to last"
+        },
+        {
+          "items": [
+            "Leave the bag flat for two to four hours until the paint feels fully dry, then give it a full 24 hours before washing or filling",
+            "Read the label on your fabric paint and follow its setting instructions — most ask you to iron the design on the reverse side",
+            "Iron on a medium heat with a cloth between the iron and the bag, so the paint sets without scorching the fabric"
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "h3",
+          "text": "Step 4: Fill with wrapped treats and tie with pastel ribbon"
+        },
+        {
+          "items": [
+            "Slip the cardboard out and fill the bag with individually wrapped treats — foil eggs, small chocolates or jelly beans in twists",
+            "Pull the drawstring closed so the top gathers into two little bunny ears",
+            "Tie a pastel ribbon around the gathered top in a small bow, and trim the ends at an angle",
+            "Tuck a tiny sprig of dried flowers or a small paper tag into the bow"
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "p",
+          "text": "The ribbon holds the drawstring shut and gives the bag its finished look. Pick a colour that picks up the paint — soft pink with a pink bunny, mint with a mint one — and the whole bag will look planned."
+        }
+      ],
+      "heading": "Set the Paint, Fill and Tie: Steps 3 and 4 for Your Easter Bunny Treat Bags"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "An Easter bunny treat bag is at its best when it is given, not stored. The whole point is the little moment when someone opens the bag and finds treats inside, so think about where each bag is going."
+        },
+        {
+          "t": "h3",
+          "text": "Where Easter bunny treat bags shine"
+        },
+        {
+          "items": [
+            "Tucked into an Easter basket — the classic spot, one bag per child, each in a different pastel colour",
+            "As a place setting at an Easter brunch, with the guest's name on a small tag tied to the bow",
+            "For teachers, at the end of the spring term — a small thank-you that costs almost nothing",
+            "In a spring party favour bag, one per guest, each with a few chocolates and a tiny treat",
+            "On a mantel or a side table as part of your Easter display — a row of pastel bags with tulips looks like a shop window"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "Gifting and colour pairings"
+        },
+        {
+          "t": "p",
+          "text": "Easter bunny treat bags make wonderful gifts because they are personal without being expensive. Make a set of three in matching pastels for a birthday, or stencil each bag in a child's favourite colour and give it with a note about the egg hunt. Pink and mint on cream is the soft spring pairing; lavender and yellow with a pale blue ribbon feels fresh and sunny."
+        }
+      ],
+      "heading": "Styling and Uses for Easter Bunny Treat Bags"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A stencilled cotton bag is easy to live with, and a little care keeps it looking fresh for years. The project invites new ideas every time you pick up a different stencil."
+        },
+        {
+          "t": "h3",
+          "text": "Keeping them fresh, and making them yours"
+        },
+        {
+          "items": [
+            "Wash the bags gently by hand or on a cold cycle, turned inside out, and skip the dryer so the paint stays soft",
+            "Store finished bags flat in a drawer between Easters, with tissue paper between them",
+            "If a corner of the paint starts to lift, press it flat with a warm iron through a cloth — the heat usually re-seals it",
+            "Try a different stencil next time — a chick, a tulip or a speckled egg — and the same four steps give you a whole new bag",
+            "Use a darker bag with white or gold fabric paint for a bold look — deep navy or sage green makes pastel paint glow",
+            "Make a matching set of three and tie them together as a gift for a friend"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "p",
+          "text": "Our favourite version is the simplest one: a cream cotton bag, a pink bunny stencil, a mint ribbon, tucked into a wicker basket with tulips and foil eggs. It cost a few dollars, took one quiet afternoon, and it is still the first thing we reach for when Easter comes around."
+        }
+      ],
+      "heading": "Care and Variations for Your Easter Bunny Treat Bags"
+    }
+  ],
+  "slug": "easter-bunny-treat-bags",
+  "subcategory": "Handmade Gifts",
+  "title": "Easter Bunny Treat Bags: Stencil-Painted Cotton Bags for Easter Baskets and Spring Gifts",
+  "to": "#275E7E",
+  "video": "easter-bunny-treat-bags"
+
+}),
+  P({
+
   "bannerTitle": "Slow Cozy Winter Mornings",
   "category": "seasonal-living",
   "date": "2026-11-29",

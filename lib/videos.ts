@@ -16,6 +16,17 @@ export type VideoEntry = {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: "easter-bunny-treat-bags",
+    title: "DIY Easter Bunny Treat Bags – Cute Handmade Gift Ideas",
+    description: "Decorate cotton treat bags with a simple bunny stencil and pastel fabric paint — perfect for Easter baskets, spring parties and small gifts.",
+    category: "diy-crafts",
+    topic: "Easter crafts",
+    articleSlug: "easter-bunny-treat-bags",
+    poster: "/img/a48-a",
+    durationSec: 30,
+    date: "2026-11-29",
+  },
+  {
     slug: "pressed-flower-bookmarks",
     title: "DIY Pressed Flower Bookmarks – Easy Spring Craft",
     description: "Make delicate botanical bookmarks with real pressed flowers and simple supplies — a lovely spring craft for book lovers, handmade gifts and thoughtful teacher presents.",
