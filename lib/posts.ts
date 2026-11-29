@@ -93,8 +93,6 @@ const P = (o: Post) => o;
 
 export const POSTS: Post[] = [
   P({
-  P(
-  {
     "bannerTitle": "Secret Santa Gift Ideas",
     "category": "holidays",
     "date": "2026-11-29",
@@ -393,6 +391,7 @@ export const POSTS: Post[] = [
     "to": "#B95E14"
   }),
 
+  P({
   "bannerTitle": "Easter Bunny Treat Bags",
   "category": "diy-crafts",
   "date": "2026-11-29",
