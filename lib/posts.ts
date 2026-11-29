@@ -94,6 +94,593 @@ const P = (o: Post) => o;
 export const POSTS: Post[] = [
   P({
 
+  "bannerTitle": "Pressed Flower Bookmarks DIY",
+  "category": "diy-crafts",
+  "date": "2026-11-29",
+  "excerpt": "Pressed flower bookmarks turn tiny dried blooms into a keepsake you can actually use. Real flowers, a sheet of cardstock and a laminating pouch — four easy steps and you have a gift worth giving.",
+  "faqs": [
+    {
+      "a": "With a good seal, years. The laminating pouch keeps out air and damp, which is what makes dried flowers crumble and fade. Keep the bookmark out of direct sun and away from water, and the colours will stay soft and true.",
+      "q": "How long do pressed flower bookmarks last?"
+    },
+    {
+      "a": "No. A laminator gives the neatest seal, but self-sealing laminating sheets work just as well. Peel the backing, lay your design face down on the sticky side, smooth it flat with a credit card to push out air bubbles, then press the second sheet on top.",
+      "q": "Do I need a laminator to make pressed flower bookmarks?"
+    },
+    {
+      "a": "Small, flat flowers press best — violets, pansies, daisies, forget-me-nots, tiny cosmos and small fern fronds. Pick blooms with thin petals and a flat face; thick flowers like roses hold too much moisture and often turn brown. Press them for two to three weeks inside a heavy book, and only use flowers that feel fully dry and papery.",
+      "q": "What flowers work best for pressed flower bookmarks?"
+    },
+    {
+      "a": "Sunlight is the main culprit — UV light bleaches dried petals faster than anything else. Store finished bookmarks inside a book or a box when you are not using them, and hang display ones on a wall that never gets direct sun. A UV-protective pouch helps too.",
+      "q": "How do I keep pressed flower bookmarks from fading?"
+    }
+  ],
+  "from": "#4E8FB8",
+  "hero": {
+    "alt": "Transparent pressed flower bookmarks with tiny pink, yellow and purple dried flowers resting on cream books in soft spring daylight, botanical editorial photograph",
+    "src": "/img/a46-hero"
+  },
+  "images": [
+    {
+      "after": 3,
+      "img": {
+        "alt": "Pressed pink, yellow and purple flowers arranged in a vertical botanical composition on cream cardstock, hands placing the design between clear laminating sheets, soft daylight",
+        "caption": "Lay the flowers out on the cardstock first and step back to check the shape before you seal anything — moving them later is not an option.",
+        "src": "/img/a46-a"
+      }
+    },
+    {
+      "after": 5,
+      "img": {
+        "alt": "Finished transparent pressed flower bookmark with a pastel pink ribbon tassel resting on an open cream book beside a small vase of fresh spring flowers",
+        "caption": "A finished bookmark in its natural home — tucked into a book, with a ribbon tassel that makes it easy to find your page.",
+        "src": "/img/a46-b"
+      }
+    }
+  ],
+  "intro": "Pressed flower bookmarks are the kind of project that makes you wonder why you did not try it years ago. You take a few tiny dried flowers — the sort you pressed in a book as a kid and forgot about — and turn them into something you can hold, use and give away. The whole thing takes about half an hour, costs a few dollars, and the result looks like something from a gift shop: clear, glossy, and full of real petals that will never wilt. We make a batch every spring when the garden is full of violets and daisies, and they end up as birthday gifts, teacher presents and little thank-yous all year. This guide walks you through it in four easy steps, plus the styling ideas and small tricks that keep your bookmarks flat, clear and lovely for years.",
+  "motif": "snow",
+  "readTime": 9,
+  "sections": [
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Pressed flower bookmarks work because they solve the one problem every flower lover has: real flowers die. A bouquet lasts a week, a pressed flower in a book lasts a lifetime but you never see it. Sealed inside a clear bookmark, the flowers stay where you can enjoy them — between the pages of the book you are reading. The petals keep their colour and shape, and the bookmark itself is useful, so it never ends up in a drawer."
+        },
+        {
+          "t": "h3",
+          "text": "Cheap, quick and easy to give away"
+        },
+        {
+          "t": "p",
+          "text": "The other reason we love this project is how little it asks of you. There is no glue gun, no sewing, no drying time — the flowers are already dry when you start. The supplies cost a few dollars, the work takes about half an hour, and you can make five or six bookmarks in one sitting."
+        },
+        {
+          "items": [
+            "Cost: about $5 to $8 for cardstock, laminating sheets and ribbon, and less if you already own the tools",
+            "Time: about 30 minutes of hands-on work, plus pressing time if your flowers are not dry yet",
+            "Skill level: true beginner — if you can arrange flowers on a piece of paper, you can make this",
+            "Result: a clear, glossy bookmark with real flowers sealed inside — pretty, useful and easy to gift"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "p",
+          "text": "Best of all, each bookmark is one of a kind. No two flowers press exactly the same way, so no two bookmarks ever match — and that is the point. When you give one away, you are giving a little piece of your own garden."
+        }
+      ],
+      "heading": "Why Pressed Flower Bookmarks Work So Well"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Everything on this list fits in a small basket, and you may already have most of it at home. Lay it all out on your table before you start so the making part flows without a hunt for a missing piece halfway through."
+        },
+        {
+          "t": "h3",
+          "text": "The materials list"
+        },
+        {
+          "items": [
+            "Fully pressed and dried flowers — small, flat blooms such as violets, pansies, daisies and forget-me-nots, plus a few tiny leaves",
+            "Cardstock — cream or white, medium weight, cut to bookmark size (about 2 by 6 inches)",
+            "Clear self-sealing laminating sheets — or laminator pouches if you own a laminator",
+            "Sharp scissors, a hole punch, and pastel ribbon (about 8 inches per bookmark) for the tassel"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "p",
+          "text": "A quick note on the flowers: they must be fully dry before you start. A flower that still holds moisture will go mouldy inside the laminate, and there is no fixing it once the pouch is sealed. If you press your own, give them two to three weeks between sheets of blotting paper inside a heavy book — if a petal feels cool or soft, it is not ready; if it feels papery and crisp, it is."
+        }
+      ],
+      "heading": "What You Need for Pressed Flower Bookmarks"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "This is the creative part, and the one that decides how good the finished bookmark looks. Take your time here — a thoughtful arrangement is what turns a handful of dried flowers into something that looks designed rather than random."
+        },
+        {
+          "t": "h3",
+          "text": "Step 1: Arrange fully dried flowers on cardstock"
+        },
+        {
+          "items": [
+            "Cut your cardstock to bookmark size — about 2 inches wide and 6 inches tall works well for most books",
+            "Sort your pressed flowers by colour and size, and pick 5 to 8 blooms plus a leaf or two for each bookmark",
+            "Lay the flowers on the cardstock without gluing anything yet, and try a vertical composition — a tall stem down the middle with smaller blooms branching off it",
+            "Mix the colours: pink, yellow and purple sit beautifully together, with a green leaf or two to break them up",
+            "Step back and look at the shape from arm's length — it should read as one loose bouquet, not a scattered pile"
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "p",
+          "text": "A few tricks from our own table: put your biggest flower slightly above the middle of the card — the eye goes there first — and let the smaller blooms trail towards the bottom. Leave a little room around the edges so no petal gets cut off when you trim the bookmark later."
+        }
+      ],
+      "heading": "Arrange the Flowers: Step 1 for Your Pressed Flower Bookmarks"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Sealing is the moment the bookmark comes together — the loose flowers become one clear, glossy object. Work slowly here and keep your hands clean, because every fingerprint and air bubble shows through the clear laminate."
+        },
+        {
+          "t": "h3",
+          "text": "Step 2: Place the design between laminating sheets and seal"
+        },
+        {
+          "items": [
+            "Peel the backing off one self-sealing laminating sheet and lay it sticky side up on your table",
+            "Lift your cardstock — flowers and all — and set it gently in the centre of the sticky sheet",
+            "Smooth the card down from the middle outwards with the flat of your hand, so no air gets trapped underneath",
+            "Peel the second sheet and lay it over the top, sticky side down, lining up the edges as best you can",
+            "Press the two sheets together from the centre outwards, then run a credit card across the surface to push out any air bubbles"
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "p",
+          "text": "Air bubbles are the one thing that can spoil a sealed bookmark, and they are easy to avoid if you work from the centre outwards. If a small bubble does appear, lift the edge of the top sheet right back to the bubble and smooth it down again — you get one clean do-over before the adhesive sets."
+        }
+      ],
+      "heading": "Seal the Design: Step 2 for Your Pressed Flower Bookmarks"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The sealing is done — now the bookmark needs its finishing touches. Trimming, punching and tying the ribbon take about five minutes, and they are what make the bookmark look shop-bought rather than homemade."
+        },
+        {
+          "t": "h3",
+          "text": "Step 3: Trim the bookmark with slightly rounded corners"
+        },
+        {
+          "items": [
+            "Trim around the cardstock with sharp scissors, leaving a border of about an eighth of an inch of clear laminate on every side",
+            "Keep the border even all the way around — it is the frame that holds the seal closed",
+            "Round the corners slightly as you cut, so the bookmark slides in and out of books without catching"
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "h3",
+          "text": "Step 4: Punch a hole and add a ribbon tassel"
+        },
+        {
+          "items": [
+            "Punch a small hole near the top of the bookmark, about a quarter inch from the edge, through the laminate border",
+            "Cut a length of pastel ribbon about 8 inches long, fold it in half, and push the loop through the hole",
+            "Pull the two loose ends through the loop and tug gently to knot it, then trim the ends at an angle"
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "p",
+          "text": "The ribbon is more than decoration: it is the tab you grab to pull the bookmark out of the book. Pick a colour that picks up one of the flowers — soft pink with pink blooms, pale yellow with daisies, lavender with violets — and the whole bookmark will look planned."
+        }
+      ],
+      "heading": "Trim, Punch and Tie: Steps 3 and 4 for Your Pressed Flower Bookmarks"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A pressed flower bookmark is at its best when it is used, not stored. The whole point is to see the flowers every time you open your book, so give it a home where it will actually be reached for — and think about who else in your life would love one."
+        },
+        {
+          "t": "h3",
+          "text": "Where pressed flower bookmarks shine"
+        },
+        {
+          "items": [
+            "Tucked into a favourite novel — the classic spot, and the first thing you see when you sit down to read",
+            "Inside a journal or planner, marking the page you return to every day",
+            "As a gift inside a book — slip one into a birthday present and the wrapping does half the work",
+            "For teachers, at the end of term — a small, personal thank-you that costs almost nothing",
+            "In a wedding or baby-shower favour bag, one per guest, each with different flowers"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "Gifting and colour pairings"
+        },
+        {
+          "t": "p",
+          "text": "Pressed flower bookmarks make wonderful gifts because they are personal without being expensive. Make a set of three in matching colours for a birthday, or press flowers from your own garden and give the bookmark with a note about where they grew. For colour, pink and yellow with cream cardstock is the soft spring pairing, and purple and white with a lavender ribbon feels calm and classic."
+        }
+      ],
+      "heading": "Styling and Gifting Your Pressed Flower Bookmarks"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A sealed bookmark is easy to live with, and a little care keeps it looking fresh for years. Most problems have simple fixes, and the project invites new ideas every time you press a different flower."
+        },
+        {
+          "t": "h3",
+          "text": "Keeping them fresh, and making them yours"
+        },
+        {
+          "items": [
+            "Keep bookmarks out of direct sun — UV light fades dried petals, so store them inside a book when you are not using them",
+            "Wipe the laminate with a dry cloth if it gets dusty; never use water or cleaner on the seal",
+            "If a corner starts to lift, press it flat under a heavy book overnight — the adhesive usually re-seals",
+            "Press flowers from your own garden each season so every bookmark tells you when it was made",
+            "Try a dark cardstock for a bold look — deep navy or charcoal makes pale flowers glow",
+            "Make a matching set of three and tie them together as a gift for a book lover"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "p",
+          "text": "Our favourite version is the simplest one: cream cardstock, a tall stem of pink, yellow and purple blooms, a clear seal and a soft pink ribbon, tucked into the book on our bedside table. It cost a few dollars, took one quiet afternoon, and it is still the first thing we see when we open the book each night. Now you can make one too."
+        }
+      ],
+      "heading": "Care and Variations for Your Pressed Flower Bookmarks"
+    }
+  ],
+  "slug": "pressed-flower-bookmarks",
+  "subcategory": "Handmade Gifts",
+  "title": "Pressed Flower Bookmarks: DIY Botanical Bookmarks with Real Dried Flowers for Book Lovers",
+  "to": "#275E7E",
+  "video": "pressed-flower-bookmarks"
+
+}),
+  P({
+
+  "bannerTitle": "Cozy Christmas Eve Traditions",
+  "category": "seasonal-living",
+  "date": "2026-11-28",
+  "excerpt": "Christmas Eve traditions that are slow, cozy and easy to repeat: kids' activities, a warm dinner, a lights drive and a quiet hour before bed \u2014 pick your two.",
+  "faqs": [
+    {
+      "a": "Keep them short and physical: a Christmas Eve box at 5 pm, reindeer food on the lawn, a letter to Santa and one film in pajamas. Kids under five do best with two traditions and a normal bedtime \u2014 overtired kids remember the meltdown, not the magic.",
+      "q": "What are the best Christmas Eve traditions for families with young kids?"
+    },
+    {
+      "a": "Start the first one around 4 or 5 pm, when the light goes and the house feels Christmassy. Most families run two or three traditions between 4 pm and bedtime, then keep one quiet tradition for the grown-ups after the kids are asleep.",
+      "q": "When should you start Christmas Eve traditions?"
+    },
+    {
+      "a": "New pajamas, a storybook, a hot chocolate sachet and one small treat \u2014 a bath bomb, a puzzle or a candy cane. Keep it to four or five items so it feels like a treat, not a second round of presents.",
+      "q": "What do you put in a Christmas Eve box?"
+    },
+    {
+      "a": "A candlelit walk, a slow dinner with one borrowed dish like tamales or the Feast of the Seven Fishes, a letter to your future self and an hour with phones in another room. The quiet ones are often the ones people keep for years.",
+      "q": "What Christmas Eve traditions work for adults without kids?"
+    }
+  ],
+  "from": "#7FA653",
+  "hero": {
+    "alt": "Warm Christmas living room at night with a lit tree, fireplace with stockings and leather sofas",
+    "src": "/img/a45-hero"
+  },
+  "images": [
+    {
+      "after": 2,
+      "img": {
+        "alt": "Two mugs of hot chocolate topped with marshmallows under Christmas tree branches",
+        "caption": "Two mugs of cocoa with marshmallows \u2014 the hot chocolate bar, ready in 20 minutes.",
+        "src": "/img/a45-a"
+      }
+    },
+    {
+      "after": 4,
+      "img": {
+        "alt": "Two people walking down a snowy street at night under golden Christmas light decorations",
+        "caption": "A slow walk under the lights \u2014 the out-and-about tradition that costs nothing.",
+        "src": "/img/a45-b"
+      }
+    },
+    {
+      "after": 6,
+      "img": {
+        "alt": "Flat lay of Christmas Eve box contents: striped pajamas, a storybook, cocoa sachets, a candy cane and a wrapped gift on a knit blanket",
+        "caption": "The Christmas Eve box, packed the day before \u2014 pajamas, a book, cocoa and one small treat.",
+        "src": "/img/a45-c"
+      }
+    }
+  ],
+  "intro": "Christmas Eve traditions are what turn December 24 from a busy evening into the night everyone remembers. The tree is up, the house smells like cinnamon, and for a few hours nothing needs doing except being together. The best traditions are small ones \u2014 a box opened at 5 pm, cocoa on the sofa, a slow drive past the lights. They cost next to nothing and they come back every year on their own. Pick two or three from this list, try them this year, and keep the ones your family asks for again.",
+  "motif": "leaf",
+  "readTime": 10,
+  "sections": [
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Every family tradition was new once. Someone tried it one December, the kids asked for it again the next year, and suddenly it was just what you do. The best Christmas Eve traditions work like that \u2014 small, cheap and easy to repeat, not a big production that leaves you tired before the day even starts."
+        },
+        {
+          "t": "p",
+          "text": "We like to pick two or three and let them grow. One for the kids before bed, one around food, and one quiet one for the grown-ups. That's enough. Ten traditions sounds fun on Pinterest and feels like a second job by 8 pm."
+        },
+        {
+          "t": "h3",
+          "text": "What makes a Christmas Eve tradition stick"
+        },
+        {
+          "items": [
+            "It's easy to repeat \u2014 no special shopping trip or three-hour setup",
+            "It happens at the same moment every year, so everyone looks forward to it",
+            "It has a little story behind it, even a one-sentence one",
+            "It costs next to nothing \u2014 pajamas, paper, cocoa, a walk",
+            "Someone in the family asks for it again next year"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "p",
+          "text": "If a tradition checks three of those boxes, keep it. If it needs a spreadsheet and a budget, let it go."
+        }
+      ],
+      "heading": "Christmas Eve Traditions Worth Starting This Year"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The hours before bed are the magic window. Kids are tired, the house smells like cinnamon, and everything feels a bit more exciting than usual. Keep the plans short \u2014 fifteen to thirty minutes each \u2014 and let the kids do the doing."
+        },
+        {
+          "t": "h3",
+          "text": "Christmas Eve activities kids actually remember"
+        },
+        {
+          "items": [
+            "Open a Christmas Eve box \u2014 new pajamas, a book, a hot chocolate sachet and one small treat",
+            "Sprinkle reindeer food on the lawn \u2014 oats and glitter, or just oats if you'd rather skip the glitter",
+            "Write a letter to Santa and leave it by the tree with a carrot for the reindeer",
+            "Hide a pickle ornament on the tree \u2014 whoever finds it first gets a small prize in the morning",
+            "Host a Polar Express night \u2014 pajamas, golden bells and hot chocolate served in mugs",
+            "Read one Christmas story aloud, one page each, taking turns"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "p",
+          "text": "A note on timing: start the box around 5 pm and keep bedtime close to normal. Overtired kids don't remember the magic, they remember the meltdown."
+        },
+        {
+          "t": "h3",
+          "text": "How long does each one take?"
+        },
+        {
+          "items": [
+            "Christmas Eve box: 10 minutes to open, then pajamas on",
+            "Reindeer food: 5 minutes outside, boots on",
+            "Letter to Santa: 15 minutes with crayons and paper",
+            "Pickle ornament hunt: 5 minutes of pure chaos",
+            "Polar Express night: the film runs 100 minutes, so start by 6:30"
+          ],
+          "t": "ol"
+        }
+      ],
+      "heading": "Christmas Eve Traditions for Kids Before Bed"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Not every tradition needs to leave the house. Some of the best Christmas Eve traditions happen on the sofa, in pajamas, with the lights low and the tree doing most of the work."
+        },
+        {
+          "t": "h3",
+          "text": "Build a hot chocolate bar in 20 minutes"
+        },
+        {
+          "items": [
+            "Cocoa made with whole milk, not water \u2014 it tastes twice as rich",
+            "Toppings in small bowls: mini marshmallows, crushed candy canes, chocolate shavings, whipped cream",
+            "One grown-up drink: a spoonful of cinnamon and a dash of vanilla",
+            "Mugs warmed first with hot water so the cocoa stays hot longer",
+            "A tray, so the whole thing can move to the sofa in one trip"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "p",
+          "text": "Set it up on the kitchen counter at 4 pm and leave it out till bedtime. People drift over on their own \u2014 that's the whole point."
+        },
+        {
+          "t": "h3",
+          "text": "A slow evening that runs itself"
+        },
+        {
+          "items": [
+            "4:00 \u2014 hot chocolate bar out, pajamas on",
+            "5:00 \u2014 Christmas Eve box, then reindeer food outside",
+            "6:00 \u2014 dinner, something simple like soup and bread",
+            "7:30 \u2014 one film, blankets, popcorn, phones in another room",
+            "9:00 \u2014 stockings hung, cookies and milk by the tree, lights out"
+          ],
+          "t": "ol"
+        }
+      ],
+      "heading": "A Cozy Christmas Eve at Home"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "In a lot of families, the biggest meal of the season lands on Christmas Eve, not Christmas Day. Borrowing one dish from another country is an easy way to start a tradition that feels special without a lot of extra work."
+        },
+        {
+          "t": "h3",
+          "text": "Five Christmas Eve suppers worth borrowing"
+        },
+        {
+          "items": [
+            "Feast of the Seven Fishes (Italy) \u2014 seven small seafood dishes; even two or three count if seven feels like a lot",
+            "Tamales on Noche Buena (Mexico) \u2014 make them the weekend before and freeze them; steam on the night",
+            "Wigilia (Poland) \u2014 share the op\u0142atek wafer, then twelve meatless dishes; start with just the wafer and one soup",
+            "Rice porridge with one hidden almond (Scandinavia) \u2014 whoever finds it gets a small prize",
+            "A birthday cake for Jesus \u2014 a simple sponge with candles, sung over before bed"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "p",
+          "text": "You don't need all twelve dishes or all seven fishes. Pick the one part that sounds fun, do it properly, and let the rest be soup and bread."
+        },
+        {
+          "t": "h3",
+          "text": "Keep dinner simple if the evening is full"
+        },
+        {
+          "t": "p",
+          "text": "A pot of soup, good bread and a cheese board feeds twelve people and takes forty minutes. Save the big cooking for Christmas Day, when there's daylight and time."
+        }
+      ],
+      "heading": "Christmas Eve Dinner Traditions from Around the World"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A short trip out makes the evening feel bigger than the living room. The trick is to keep it under an hour \u2014 cold, tired kids and a long drive are a bad mix."
+        },
+        {
+          "t": "h3",
+          "text": "Out-and-about Christmas Eve ideas"
+        },
+        {
+          "items": [
+            "Drive the back roads for a Christmas lights scavenger hunt \u2014 print a list: a reindeer, a blue tree, a snowman, a house with too many lights",
+            "Go caroling to two or three neighbors with a loaf of bread or a plate of cookies",
+            "Walk to a candlelight service \u2014 most start at 7 or 8 pm and run about an hour",
+            "Ice skating at a local rink \u2014 one hour, then cocoa on the way home",
+            "A winter solstice walk on the shortest day \u2014 December 21, lanterns or torches in hand"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "p",
+          "text": "Bring a flask of cocoa and a blanket for the car. The drive home, warm and sleepy with Christmas music on, is half the tradition."
+        },
+        {
+          "t": "h3",
+          "text": "A Christmas lights scavenger hunt list"
+        },
+        {
+          "items": [
+            "A house with a Santa on the roof",
+            "A tree lit in only one color",
+            "A reindeer, a snowman and a star \u2014 one point each",
+            "The brightest house on the street \u2014 everyone votes",
+            "A window with candles in it"
+          ],
+          "t": "ol"
+        }
+      ],
+      "heading": "Christmas Eve Traditions Outside the House"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Once the kids are asleep, the house goes quiet and the tree lights are the only ones on. That's when the grown-up traditions happen \u2014 slow, small and mostly free."
+        },
+        {
+          "t": "h3",
+          "text": "Five quiet traditions for after bedtime"
+        },
+        {
+          "items": [
+            "Write a letter to your future self about what this year meant \u2014 open it next December",
+            "Fill stockings slowly, with the good chocolate at the bottom",
+            "One hour with phones in another room \u2014 just talking, or just sitting",
+            "A candlelit walk around the block, just the two of you",
+            "Hang one new ornament that marks something from this year \u2014 a trip, a baby, a new home"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "p",
+          "text": "None of these need a photo or a post. Some traditions are better when they stay inside the family."
+        }
+      ],
+      "heading": "Quiet Christmas Eve Traditions for Grown-Ups"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A plan takes the stress out of the night. Here's a timeline that works for most families \u2014 move it an hour earlier for little kids, an hour later for teens."
+        },
+        {
+          "t": "h3",
+          "text": "Christmas Eve hour by hour"
+        },
+        {
+          "items": [
+            "3:00 pm \u2014 bake cookies for Santa, leave the dough to chill",
+            "4:00 pm \u2014 hot chocolate bar out, pajamas on",
+            "5:00 pm \u2014 Christmas Eve box, reindeer food on the lawn",
+            "6:00 pm \u2014 dinner, something simple",
+            "7:00 pm \u2014 lights drive or a short walk outside",
+            "8:00 pm \u2014 one film, blankets and popcorn",
+            "9:00 pm \u2014 stockings hung, cookies and milk by the tree",
+            "9:30 pm \u2014 kids to bed, quiet hour for the grown-ups"
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "h3",
+          "text": "Prep the day before so the night stays slow"
+        },
+        {
+          "items": [
+            "Wrap the Christmas Eve box and put it by the tree",
+            "Mix the reindeer food in a jar by the door",
+            "Print the lights scavenger hunt list",
+            "Chill the cookie dough and set out the mugs",
+            "Charge the camera \u2014 or just enjoy it and skip the photos"
+          ],
+          "t": "ul"
+        }
+      ],
+      "heading": "Your Simple Christmas Eve Timeline"
+    }
+  ],
+  "slug": "christmas-eve-traditions",
+  "subcategory": "Winter Ideas",
+  "title": "Christmas Eve Traditions 2026: Cozy Family Ideas, Kids' Activities & a Slow Magical Night",
+  "to": "#46682F"
+}),
+  P({
+
   "bannerTitle": "Sheer Mesh Tops, Styled",
   "category": "lifestyle",
   "date": "2026-11-28",

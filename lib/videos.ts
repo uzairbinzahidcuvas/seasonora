@@ -16,6 +16,17 @@ export type VideoEntry = {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: "pressed-flower-bookmarks",
+    title: "DIY Pressed Flower Bookmarks – Easy Spring Craft",
+    description: "Make delicate botanical bookmarks with real pressed flowers and simple supplies — a lovely spring craft for book lovers, handmade gifts and thoughtful teacher presents.",
+    category: "diy-crafts",
+    topic: "Spring botanical crafts",
+    articleSlug: "pressed-flower-bookmarks",
+    poster: "/img/a46-a",
+    durationSec: 30,
+    date: "2026-11-29",
+  },
+  {
     slug: "heart-photo-garland",
     title: "DIY Heart Photo Garland – Cute Handmade Room Decor",
     description: "Make a personalized photo garland with paper hearts, mini wooden clips and favourite printed memories — a sweet handmade decoration for bedrooms, celebrations and Valentine's Day.",
