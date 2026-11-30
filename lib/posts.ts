@@ -350,7 +350,7 @@ export const POSTS: Post[] = [
   P({
     "bannerTitle": "Christmas Gift Wrapping Ideas",
     "category": "holidays",
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "excerpt": "Christmas gift wrapping ideas that look store-bought but cost almost nothing: 15 easy DIY wraps with kraft paper, velvet ribbon, dried oranges and wax seals.",
     "faqs": [
       {
