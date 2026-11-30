@@ -16,6 +16,17 @@ export type VideoEntry = {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: "floral-air-dry-clay-trinket-dishes",
+    title: "DIY Floral Clay Trinket Dishes – Easy Handmade Decor",
+    description: "Make elegant floral jewelry dishes with air-dry clay and simple tools — a creative handmade gift for birthdays, Mother's Day and spring celebrations.",
+    category: "diy-crafts",
+    topic: "Spring gifts and vanity decor",
+    articleSlug: "floral-air-dry-clay-trinket-dishes",
+    poster: "/img/a51-a",
+    durationSec: 30,
+    date: "2026-11-30",
+  },
+  {
     slug: "easter-bunny-treat-bags",
     title: "DIY Easter Bunny Treat Bags – Cute Handmade Gift Ideas",
     description: "Decorate cotton treat bags with a simple bunny stencil and pastel fabric paint — perfect for Easter baskets, spring parties and small gifts.",

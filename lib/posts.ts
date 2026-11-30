@@ -93,6 +93,584 @@ const P = (o: Post) => o;
 
 export const POSTS: Post[] = [
   P({
+    "bannerTitle": "Floral Clay Trinket Dishes",
+    "category": "diy-crafts",
+    "date": "2026-11-30",
+    "excerpt": "Floral air-dry clay trinket dishes turn a lump of soft clay into a pretty little home for your rings and earrings. Four easy steps, a handful of cheap supplies, and a dish that looks like it came from a boutique.",
+    "faqs": [
+      {
+        "a": "Plan on 24 to 48 hours, depending on how thick your clay is and how warm the room is. A 5 mm dish in a warm room is usually dry in a day; a thicker dish or a cold room can take two full days. The dish is ready when it no longer feels cool to the touch and sounds faintly hollow when you tap it. Don't paint or seal before then \u2014 paint on damp clay peels, and sealing traps moisture that can crack the surface.",
+        "q": "How long do floral air-dry clay trinket dishes take to dry?"
+      },
+      {
+        "a": "Yes \u2014 the sealant is what makes the dish usable. Unsealed air-dry clay soaks up moisture from the air and from your hands, and it stains easily. Two thin coats of a clay-compatible sealant (matte or gloss, your pick) protect the paint and give the surface a wipe-clean finish. Let each coat dry fully before the next, and leave the last coat to cure overnight.",
+        "q": "Do floral air-dry clay trinket dishes need sealing?"
+      },
+      {
+        "a": "Ordinary acrylic paint is the best choice \u2014 it sticks well to dry clay, dries fast and comes in every pastel shade you could want. Use a small brush for the flowers and a slightly bigger one for the wash of colour over the rest. Avoid watercolour, which sinks in and looks patchy, and skip spray paint, which can stay tacky on clay. A light sanding with fine sandpaper before painting helps the paint grip if the surface feels very smooth.",
+        "q": "What paint works best on floral air-dry clay trinket dishes?"
+      },
+      {
+        "a": "Yes, with a little help. The rolling and stamping are perfect for kids \u2014 pressing flower stamps into soft clay is satisfying at any age. An adult should handle the craft knife for cutting the circle, and younger kids will need help shaping the clay over the bowl without tearing it. Use washable acrylic paint and cover the table, and let the drying happen overnight so nobody is tempted to poke it.",
+        "q": "Can kids make floral air-dry clay trinket dishes?"
+      }
+    ],
+    "from": "#4E8FB8",
+    "hero": {
+      "alt": "Handmade white and pastel floral air-dry clay trinket dishes with embossed flowers holding gold rings and earrings on a bright minimalist vanity",
+      "src": "/img/a51-hero"
+    },
+    "images": [
+      {
+        "after": 3,
+        "img": {
+          "alt": "Three handmade pastel floral air-dry clay trinket dishes with embossed flowers holding gold rings and pearl earrings on a white vanity",
+          "caption": "Three dishes, three pastels \u2014 make a batch in one sitting and keep one for yourself.",
+          "src": "/img/a51-a"
+        }
+      },
+      {
+        "after": 5,
+        "img": {
+          "alt": "Handmade pastel floral air-dry clay trinket dishes in pink, lilac and mint with gold jewellery beside a small vase of fresh spring flowers",
+          "caption": "Pastel paint and a little vase of flowers \u2014 the finished dishes style themselves.",
+          "src": "/img/a51-b"
+        }
+      }
+    ],
+    "intro": "Floral air-dry clay trinket dishes are the kind of project that makes your whole vanity look like you planned it. You start with a lump of soft white clay, a rolling pin and a few flower stamps, and an hour later you have a shallow little dish with embossed blooms that holds your rings and earrings like it came from a boutique. There's no kiln, no wheel and no real skill involved \u2014 if you can roll out cookie dough, you can make one of these. We made a batch in soft pastels for spring gifts, and they turned out so well we've kept one on every bedside table in the house. This guide walks you through all four steps, from rolling the clay to the final coat of sealant, plus the small tricks that keep your flowers crisp and your edges smooth.",
+    "motif": "snow",
+    "readTime": 9,
+    "sections": [
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A trinket dish solves a small daily problem: rings and earrings end up on windowsills, in coat pockets and at the bottom of handbags. A pretty dish by the sink or on the nightstand gives them a home, and when the dish itself is handmade it feels like part of the room instead of a plastic tray from a pound shop. Air-dry clay is the right material for it because it asks for nothing special \u2014 it dries in the open air, takes paint well, and costs a few dollars a pack."
+          },
+          {
+            "t": "h3",
+            "text": "Cheap, quick and easy to make in a batch"
+          },
+          {
+            "t": "p",
+            "text": "The other reason we keep coming back to this project is how little it asks of you. There is no baking, no glazing and no waiting for a kiln slot. The hands-on work takes about half an hour, and you can make three or four dishes in one sitting while the first one dries. They make lovely gifts too \u2014 a handmade dish with a pair of earrings inside is a birthday present that looks far more expensive than it was."
+          },
+          {
+            "items": [
+              "Cost: about $8 to $12 for a pack of air-dry clay, flower stamps and a small bottle of sealant \u2014 less if you already own acrylic paint",
+              "Time: about 30 minutes of hands-on work, plus 24 to 48 hours drying",
+              "Skill level: true beginner \u2014 the stamps do the pretty work for you",
+              "Best for: rings, earrings and small studs by the bed, the bathroom sink or the front door"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "One more thing in their favour: every dish comes out a little different. The stamps land in a different spot, the edges curve a little differently, and the paint settles in its own way. That is the whole point \u2014 a handmade dish should look handmade, not factory-perfect."
+          }
+        ],
+        "heading": "Why Floral Air-Dry Clay Trinket Dishes Work So Well"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "You need very little, and most of it is already in a craft drawer or a kitchen cupboard. Buy white air-dry clay rather than grey or terracotta \u2014 the pale surface shows pastel paint at its best and the embossed flowers stay visible. A small pack makes two or three dishes, so one pack is plenty for a first try."
+          },
+          {
+            "t": "h3",
+            "text": "The supply list"
+          },
+          {
+            "items": [
+              "Air-dry clay, white \u2014 one 500 g pack makes two or three dishes",
+              "Rolling pin \u2014 a small one is easier to control",
+              "Flower stamps \u2014 silicone or rubber stamps in two or three sizes",
+              "Small bowl, about 10 to 12 cm across, for shaping the dish",
+              "Craft knife \u2014 for cutting the circle and trimming the edge",
+              "Acrylic paint in soft pastel shades, plus a small brush",
+              "Clay-compatible sealant \u2014 matte or gloss, to protect the finish",
+              "Extras: a little water in a cup, a sheet of baking paper, and a soft cloth"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "If you don't own flower stamps, a real flower pressed into the clay leaves a lovely print too \u2014 try a small daisy or a sprig of lavender. Just press it in, peel it off gently, and let the clay dry before you paint. The bowl you shape over matters more than it looks: pick one with a smooth, gentle curve and a flat base, so the finished dish sits level."
+          }
+        ],
+        "heading": "What You Need for Floral Air-Dry Clay Trinket Dishes"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Start by kneading the clay for a minute or two until it feels soft and smooth, like fresh playdough. If it cracks at the edges, wet your hands lightly and knead again \u2014 a little water goes a long way with air-dry clay. Roll it into a ball, then flatten it with your palm before you pick up the rolling pin."
+          },
+          {
+            "t": "h3",
+            "text": "Getting the thickness right"
+          },
+          {
+            "t": "p",
+            "text": "Roll the clay out on baking paper so it doesn't stick to the table. Aim for a sheet about 5 mm thick \u2014 roughly the thickness of two pound coins stacked. Thinner than that and the dish feels fragile; thicker and it takes forever to dry and can crack. Roll from the centre outward, turning the sheet a quarter turn every few rolls so it stays even. If the edges split, press them back together with a damp finger."
+          },
+          {
+            "items": [
+              "Knead the clay until smooth, adding a drop of water if it cracks",
+              "Roll it into a ball and press it flat with your palm",
+              "Roll to an even 5 mm sheet, turning the clay as you go",
+              "Lift the sheet on its baking paper so it doesn't stretch"
+            ],
+            "t": "ol"
+          },
+          {
+            "t": "p",
+            "text": "Don't rush this step. An even sheet is what keeps the dish from warping as it dries, and it only takes an extra minute to get it right."
+          }
+        ],
+        "heading": "Step 1: Roll the Clay for Your Floral Air-Dry Clay Trinket Dish"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Now for the fun part. Press your flower stamps into the clay while it is still soft, starting with the biggest flower in the centre and working outward with smaller ones. Press straight down and lift straight up \u2014 wiggling the stamp blurs the petals. Leave a little space between the flowers so each one reads clearly once it's painted."
+          },
+          {
+            "t": "h3",
+            "text": "Tips for crisp, clean stamps"
+          },
+          {
+            "items": [
+              "Dust the stamp very lightly with cornflour if the clay sticks to it",
+              "Press each stamp once, firmly, and don't re-stamp the same spot",
+              "Mix one large flower with two or three small ones for a natural look",
+              "If a stamp goes wrong, smooth the clay with a damp finger and try again"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "Once the flowers are in, cut your circle. Press the rim of a bowl or a large round cutter into the clay, or trace around a plate with the craft knife. Peel away the extra clay \u2014 save it, you can knead it back into a ball and roll it again for another dish. Smooth the cut edge with a damp finger so it curves softly instead of looking sliced."
+          }
+        ],
+        "heading": "Step 2: Stamp the Flowers into Your Floral Air-Dry Clay Trinket Dish"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Lay the stamped circle gently over the outside of your small inverted bowl, pressing it down so it takes the bowl's curve. Don't pull or stretch it \u2014 just let it settle and smooth the edge with your fingers. The clay should drape like a soft blanket over the bowl, with the stamped flowers facing outward."
+          },
+          {
+            "t": "h3",
+            "text": "Drying, painting and sealing"
+          },
+          {
+            "t": "p",
+            "text": "Leave the dish on its bowl to dry for 24 to 48 hours, turning it over halfway if you can. It is dry when it no longer feels cool to the touch and sounds faintly hollow when you tap it. Rushing this step is the one mistake that ruins a dish \u2014 paint on damp clay peels, and sealing a damp dish traps moisture that cracks the surface later."
+          },
+          {
+            "items": [
+              "Lift the dried dish off the bowl and check the edge is smooth",
+              "Paint the flowers first with a small brush, then wash the rest in a soft pastel shade",
+              "Let the paint dry fully, then brush on two thin coats of sealant",
+              "Leave the sealant to cure overnight before you use the dish"
+            ],
+            "t": "ol"
+          },
+          {
+            "t": "p",
+            "text": "For the paint, we like a soft palette \u2014 blush pink, sage green and pale lilac with white flowers, or a single colour washed over the whole dish so the embossed flowers catch the light. Two thin coats of sealant beat one thick one, and a matte finish looks the most like shop-bought ceramic. Once it's cured, pop your rings and earrings inside and the dish is done."
+          }
+        ],
+        "heading": "Steps 3 and 4: Shape, Dry, Paint and Seal Your Floral Air-Dry Clay Trinket Dish"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A trinket dish earns its keep in the spots where jewellery actually lands. On the nightstand it holds the rings you take off before bed; by the bathroom sink it catches earrings before a shower; on the hallway table it keeps keys and a wedding band in one place. The pastel colours suit a spring bedroom, but a white dish with gold paint on the flowers works all year."
+          },
+          {
+            "t": "h3",
+            "text": "Gift ideas that cost almost nothing"
+          },
+          {
+            "items": [
+              "Mother's Day: a blush-pink dish with a pair of pearl studs tucked inside",
+              "Birthdays: a dish in the person's favourite colour, wrapped in tissue with a ribbon",
+              "Bridesmaids: matching dishes in the wedding colours, one per bridesmaid",
+              "Housewarming: a dish plus a small posy of flowers, ready to use on day one"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "Style it simply. The dish is the decoration, so it doesn't need much around it \u2014 a small vase, a candle and the dish itself is a complete little scene on a dresser or a shelf. If you make a set of three in different pastels, they look lovely lined up together, and each one still works on its own."
+          }
+        ],
+        "heading": "Styling and Uses for Floral Air-Dry Clay Trinket Dishes"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Air-dry clay is sturdy once it's sealed, but it isn't ceramic \u2014 treat it gently and it will last for years. Keep it away from water: don't rinse it under the tap or leave it in a steamy bathroom for long stretches. A quick wipe with a dry cloth is all the cleaning it needs."
+          },
+          {
+            "t": "h3",
+            "text": "Easy ways to make it your own"
+          },
+          {
+            "items": [
+              "Gold leaf: press a few flakes of gold leaf onto the wet sealant for a luxe finish",
+              "Different stamps: try leaves, stars or a lace doily pressed into the clay instead of flowers",
+              "Two-tone paint: paint the flowers one colour and the dish another for a bold look",
+              "Bigger bowls: shape the clay over a cereal bowl for a dish that holds bracelets too"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "If a dish chips, a dab of white paint and a fresh coat of sealant usually hides the damage. And if one cracks badly, don't bin the clay \u2014 crush it, mix it with a little water, and use it as slip to smooth the edges of your next dish. Nothing in this project goes to waste."
+          }
+        ],
+        "heading": "Care and Variations for Your Floral Air-Dry Clay Trinket Dish"
+      }
+    ],
+    "slug": "floral-air-dry-clay-trinket-dishes",
+    "subcategory": "Handmade Gifts",
+    "title": "Floral Air-Dry Clay Trinket Dishes: Make Pretty Jewelry Dishes in 4 Easy Steps",
+    "to": "#275E7E",
+    "video": "floral-air-dry-clay-trinket-dishes"
+  }),
+  P({
+    "bannerTitle": "Christmas Gift Wrapping Ideas",
+    "category": "holidays",
+    "date": "2026-11-29",
+    "excerpt": "Christmas gift wrapping ideas that look store-bought but cost almost nothing: 15 easy DIY wraps with kraft paper, velvet ribbon, dried oranges and wax seals.",
+    "faqs": [
+      {
+        "a": "Kraft paper with twine and a pine sprig. It takes three minutes, needs no special skill, and looks good even if your corners aren't perfect. If you can fold a paper aeroplane, you can wrap a gift in kraft paper — crisp folds and double-sided tape do the rest.",
+        "q": "What are the easiest Christmas gift wrapping ideas for beginners?"
+      },
+      {
+        "a": "Give the card a little stage instead of handing over a bare envelope. A small kraft box with tissue paper, a handmade envelope sealed with a wax seal, or a linen drawstring pouch hung on the tree all turn a flat card into a gift worth opening. Searches for gift card presentation are up sharply this year because people want the card to feel as thoughtful as the amount on it.",
+        "q": "What are the best Christmas gift wrapping ideas for gift cards?"
+      },
+      {
+        "a": "Slice oranges about 1/4 inch thick, lay them on a parchment-lined tray and bake at 200°F (95°C) for 2 to 3 hours, flipping once halfway, until they're dry and stiff. Cool them completely and store in a jar — they keep for months. Tie one onto each gift with twine or fix it with a dot of hot glue.",
+        "q": "How do you make dried orange slices for gift wrapping?"
+      },
+      {
+        "a": "The first weekend of December is the sweet spot. Wrap anything already bought, label it and put it away. Fresh greenery only lasts about a week indoors, so save the pine-sprig wraps for the week of Christmas. Keep one spare roll of paper and one spare ribbon — someone always buys one more gift on the 23rd.",
+        "q": "When should I start wrapping Christmas gifts?"
+      }
+    ],
+    "from": "#E3A72F",
+    "hero": {
+      "alt": "Kraft paper Christmas gifts with deep burgundy velvet bows, dried orange slices and pine sprigs against a dark green wall with fairy lights",
+      "src": "/img/a50-hero"
+    },
+    "images": [
+      {
+        "after": 2,
+        "img": {
+          "alt": "Hands tying a red satin bow on a Christmas gift in front of a decorated tree",
+          "caption": "Tying the bow by hand — one wide velvet bow does the work of every other decoration on the package.",
+          "src": "/img/a50-a"
+        }
+      },
+      {
+        "after": 4,
+        "img": {
+          "alt": "Christmas gift wrapped in cream linen fabric tied furoshiki-style with a dried orange slice and pine sprig",
+          "caption": "Furoshiki fabric wrapping — the cloth is part of the gift, and it handles bottles and odd shapes paper can't.",
+          "src": "/img/a50-b"
+        }
+      },
+      {
+        "after": 6,
+        "img": {
+          "alt": "Hands tying a silver bow on kraft paper printed with green Christmas trees",
+          "caption": "Wrapping at the kitchen table — biggest gifts first, while there's still room to work.",
+          "src": "/img/a50-c"
+        }
+      }
+    ],
+    "intro": "Christmas gift wrapping ideas are the part of the holidays most of us leave until the last minute, and it shows. We buy lovely gifts, then wrap them in whatever paper is left at the shop while sitting on the bedroom floor at 11pm on Christmas Eve. A well-wrapped gift takes about ten extra minutes and costs almost nothing — and it's the first thing anyone sees. This guide has 15 Christmas gift wrapping ideas you can actually do at home, grouped by style so you can pick one look and repeat it across every gift. Most use the same three supplies: kraft paper, ribbon and something from the garden.",
+    "motif": "star",
+    "readTime": 10,
+    "sections": [
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Every wrap in this guide follows one rule: one paper, one ribbon, one small finishing touch. The gifts that look expensive aren't the ones with five kinds of ribbon and a shop-bought bow — they're the ones where every detail matches. Pick your paper first, then your ribbon, then one natural accent like a pine sprig or a dried orange slice."
+          },
+          {
+            "t": "p",
+            "text": "Before you start, gather the basics in one place — one trip to the craft shop beats hunting for scissors every time you wrap a gift."
+          },
+          {
+            "t": "h3",
+            "text": "The basic Christmas gift wrapping kit"
+          },
+          {
+            "items": [
+              "Kraft paper roll, 30 inches wide — about $5 to $7, wraps 15 to 20 gifts",
+              "One roll of wide velvet ribbon, burgundy or forest green — $4 to $6",
+              "Natural twine, one ball — $2 to $3, lasts all season",
+              "Double-sided tape — $2, hides every seam",
+              "Sharp scissors and an old credit card for crisp edges",
+              "A sprig box: dried orange slices, pine sprigs, cinnamon sticks and eucalyptus — free from the garden or $3 to $5 at a market stall"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "Total cost for the whole kit: around $15 to $20, and it covers a full family's worth of gifts."
+          }
+        ],
+        "heading": "Christmas Gift Wrapping Ideas That Look Expensive (But Aren't)"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Kraft paper is the workhorse of Christmas gift wrapping ideas. It's cheap, it's strong, it folds into sharp corners, and it makes every ribbon colour pop. A plain brown parcel with one good ribbon looks more expensive than glossy printed paper."
+          },
+          {
+            "t": "h3",
+            "text": "Kraft paper with fresh greenery"
+          },
+          {
+            "t": "p",
+            "text": "This is the wrap we reach for most often, and it takes about three minutes per gift once you've done one. Wrap the box in kraft paper with double-sided tape, creasing every edge with your thumbnail so the corners look sharp. Cross twine around the box in both directions, tie a simple knot on top, then slide a small pine or eucalyptus sprig under the knot. The greenery stays fresh for about a week indoors, so wrap these a few days before Christmas, not three weeks early."
+          },
+          {
+            "t": "h3",
+            "text": "Kraft paper with stamped snowflakes and twine"
+          },
+          {
+            "items": [
+              "Lay the kraft paper flat and stamp snowflakes across it with white craft paint and a rubber stamp — or a cut potato",
+              "Let the paint dry for 10 minutes before you wrap, or it'll smudge on the folds",
+              "Wrap the box, then tie twine around it twice and finish with a dried orange slice tucked under the knot",
+              "Write the name on the tag in white gel pen — it reads clearly on brown paper"
+            ],
+            "t": "ol"
+          },
+          {
+            "t": "p",
+            "text": "If stamping a whole roll sounds like a lot of work, stamp just the top face of each gift. Nobody sees the bottom."
+          }
+        ],
+        "heading": "Kraft Paper Christmas Gift Wrapping Ideas"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "If one thing defines Christmas gift wrapping ideas for 2026, it's the velvet bow. Big, soft, a little bit dramatic — one oversized bow does the work of every other decoration on the package. The trick is buying ribbon that's wide enough: 1.5 inches at least, 2 inches if you can find it. Narrow ribbon makes a sad little bow; wide ribbon makes the gift."
+          },
+          {
+            "t": "h3",
+            "text": "The oversized velvet bow on plain paper"
+          },
+          {
+            "t": "p",
+            "text": "Wrap the box in plain paper — cream, ivory or deep green work best, because the bow needs a quiet background. Lay one length of ribbon across the top and tie the bow straight onto it, instead of crossing the ribbon around the box. Make the loops big, about 4 inches across, and leave the tails long, around 6 inches. Fluff the loops out and trim the tails at an angle. One bow, no other decoration."
+          },
+          {
+            "t": "h3",
+            "text": "Double ribbon: velvet over twine"
+          },
+          {
+            "items": [
+              "Wrap in kraft paper and tie natural twine around the box first, with a small flat knot",
+              "Layer a shorter length of velvet ribbon over the twine and tie the bow on top of the knot",
+              "Tuck a cinnamon stick or a dried orange slice under the bow for scent and colour",
+              "Best colour pairs: burgundy velvet on kraft, forest green velvet on cream, dusty blue velvet on white"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "This layered look costs about 40 cents extra per gift, and it's the one guests always comment on. Buy your velvet ribbon in one colour and use it on every gift — the tree looks pulled together instead of random."
+          }
+        ],
+        "heading": "Velvet Ribbon Christmas Gift Wrapping Ideas"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Dried orange slices are the cheapest decoration in this guide and the prettiest. A bag of oranges costs $3, one baking tray makes about 30 slices, and they last for months in a jar. They turn a plain brown parcel into something you'd see in a magazine."
+          },
+          {
+            "t": "h3",
+            "text": "Dried orange slices for gift wrapping in 3 steps"
+          },
+          {
+            "items": [
+              "Slice 3 to 4 oranges into rounds about 1/4 inch thick — thinner slices dry faster and curl less",
+              "Lay them on a baking tray lined with parchment and bake at 200°F (95°C) for 2 to 3 hours, flipping once halfway, until dry and stiff",
+              "Cool completely, then store in a jar. Tie one slice onto each gift with twine, or glue one to the top with a dot of hot glue"
+            ],
+            "t": "ol"
+          },
+          {
+            "t": "p",
+            "text": "Make them on a Sunday afternoon while something else is in the oven — they need almost no attention once they're in. If a few slices brown at the edges, use those on the bottom of the pile; the golden ones go on top."
+          },
+          {
+            "t": "h3",
+            "text": "Pine, eucalyptus and cinnamon: the natural trio"
+          },
+          {
+            "items": [
+              "Pine sprigs: free if you have a tree nearby, and they stay green for a week",
+              "Eucalyptus: $3 a bunch at the market, dries well and keeps its shape for months",
+              "Cinnamon sticks: about $2 a bag, tie two together with twine for a neat little bundle",
+              "Rosemary sprigs: the smallest option, perfect for tiny gifts"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "One sprig per gift is enough. Two looks cluttered, and the ribbon can't hold the weight. If anyone in the house has allergies, stick to dried oranges and cinnamon — no pollen, no pine sap on the paper."
+          }
+        ],
+        "heading": "Dried Orange & Natural Christmas Gift Wrapping Ideas"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Gift cards are the hardest present to wrap well, and searches for gift card presentation ideas are up 620% this year — because a bare card in an envelope feels like an afterthought. Give the card a little stage: a small box, a fabric pouch or a handmade envelope turns it into a gift worth opening."
+          },
+          {
+            "t": "h3",
+            "text": "Gift card presentation ideas that feel like a real gift"
+          },
+          {
+            "items": [
+              "The mini envelope: fold kraft paper into a small envelope, seal it with a wax seal, and tie twine around it twice",
+              "The matchbox trick: tuck the card into a small kraft gift box with tissue paper and a dried orange slice",
+              "The ornament pouch: slip the card into a small linen drawstring bag and hang it on the tree",
+              "The booklet: fold a piece of card in half, glue the gift card inside, and write a short note opposite"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "Odd shapes need a different approach. Bottles, jars and soft toys look lumpy in paper, so use fabric instead. A square of linen or a tea towel, tied Japanese furoshiki-style, wraps almost anything — and the fabric is part of the gift. A 20-inch square wraps a wine bottle; a 28-inch square handles most soft toys."
+          },
+          {
+            "t": "h3",
+            "text": "Furoshiki fabric wrapping in 4 steps"
+          },
+          {
+            "items": [
+              "Lay the fabric flat, diamond-wise, and place the gift in the centre",
+              "Fold the top and bottom corners over the gift, tucking them under",
+              "Bring the left and right corners up and tie them in a double knot on top",
+              "Tuck a pine sprig or a cinnamon stick into the knot and trim any loose threads"
+            ],
+            "t": "ol"
+          }
+        ],
+        "heading": "Christmas Gift Wrapping Ideas for Gift Cards & Odd Shapes"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Here's what wrapping a family pile actually costs when you buy smart — real prices from a craft shop and a pound shop in late November, covering about 20 medium gifts."
+          },
+          {
+            "t": "h3",
+            "text": "The honest price of wrapping 20 Christmas gifts"
+          },
+          {
+            "items": [
+              "Kraft paper roll: $6 — about 30 cents per gift",
+              "Velvet ribbon, one roll: $5 — about 25 cents per gift",
+              "Natural twine, one ball: $2 — about 10 cents per gift",
+              "Double-sided tape: $2 — about 10 cents per gift",
+              "Dried oranges (3 oranges, home-baked): $3 — about 15 cents per gift",
+              "Pine sprigs and cinnamon sticks: $3 — about 15 cents per gift",
+              "Kraft gift tags, pack of 20: $2 — 10 cents each",
+              "Total: about $23 for 20 gifts, or roughly $1.15 per gift"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "Compare that with a gift-wrapping service at $5 to $8 per gift, or printed paper at $4 a roll that only covers four or five boxes."
+          },
+          {
+            "t": "h3",
+            "text": "Three free wrapping supplies you're throwing away"
+          },
+          {
+            "items": [
+              "Brown paper shopping bags: cut them open, flip them inside out, and you have free kraft paper",
+              "Old maps, sheet music and newspaper: fold them into wraps for a vintage look that costs nothing",
+              "Ribbon saved from last year's gifts: iron it flat on low heat and it looks brand new"
+            ],
+            "t": "ul"
+          }
+        ],
+        "heading": "Christmas Gift Wrapping Ideas on a Budget"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The difference between wrapping that feels fun and wrapping that feels like a chore is a station. A kitchen table with everything in reach, a rubbish bag at your feet, and a playlist on — that's it. We wrap in two sessions: one early in December for the gifts already bought, and one on the 23rd for the last few. Nothing gets wrapped on Christmas Eve if we can help it."
+          },
+          {
+            "t": "h3",
+            "text": "Your wrapping station checklist"
+          },
+          {
+            "items": [
+              "Clear the table and lay down an old sheet",
+              "Set out paper, ribbon, twine, tape, scissors, tags and a pen in a row, in the order you use them",
+              "Keep a small bowl of dried oranges, pine sprigs and cinnamon sticks at the end of the line",
+              "Put a bin bag on the floor beside you for offcuts",
+              "Wrap the biggest gifts first, while you have the most table space",
+              "Stack finished gifts in a box, tags facing out, so you can see at a glance who's missing"
+            ],
+            "t": "ol"
+          },
+          {
+            "t": "p",
+            "text": "Time it honestly: a kraft-and-twine wrap takes about 3 minutes; a velvet-bow wrap takes about 6. Twenty gifts at 4 minutes each is 80 minutes — one film's worth of wrapping, split across two evenings."
+          },
+          {
+            "t": "h3",
+            "text": "When to start wrapping Christmas gifts"
+          },
+          {
+            "t": "p",
+            "text": "Start the first weekend of December. Wrap anything that won't be opened early, label it, and put it away. Leave travelling gifts until a few days before they go, so the corners stay sharp. Keep one spare roll of paper and one spare ribbon — someone always buys one more gift on the 23rd."
+          }
+        ],
+        "heading": "Set Up a Christmas Gift Wrapping Station"
+      }
+    ],
+    "slug": "christmas-gift-wrapping-ideas",
+    "subcategory": "Christmas",
+    "title": "Christmas Gift Wrapping Ideas: 15 Easy DIY Wraps with Kraft Paper, Velvet Ribbon & Dried Oranges",
+    "to": "#B95E14"
+  }),
+  P({
     "bannerTitle": "Secret Santa Gift Ideas",
     "category": "holidays",
     "date": "2026-11-29",
