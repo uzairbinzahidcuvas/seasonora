@@ -177,6 +177,9 @@ import a53B from "./imgdata/a53-b";
 import a54Hero from "./imgdata/a54-hero";
 import a54A from "./imgdata/a54-a";
 import a54B from "./imgdata/a54-b";
+import a55Hero from "./imgdata/a55-hero";
+import a55A from "./imgdata/a55-a";
+import a55B from "./imgdata/a55-b";
 import a34Hero from "./imgdata/a34-hero";
 import a34A from "./imgdata/a34-a";
 import a34B from "./imgdata/a34-b";
@@ -376,6 +379,9 @@ export const IMAGES: Record<string, string> = {
   "a54-hero": a54Hero,
   "a54-a": a54A,
   "a54-b": a54B,
+  "a55-hero": a55Hero,
+  "a55-a": a55A,
+  "a55-b": a55B,
   "a34-hero": a34Hero,
   "a34-a": a34A,
   "a34-b": a34B,

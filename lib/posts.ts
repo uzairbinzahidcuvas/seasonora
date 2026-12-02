@@ -94,6 +94,343 @@ const P = (o: Post) => o;
 export const POSTS: Post[] = [
   P(
 {
+  "bannerTitle": "Easy Christmas Party Appetizers",
+  "category": "food-recipes",
+  "date": "2026-12-02",
+  "excerpt": "Easy Christmas appetizers for a party: 9 crowd-pleasing finger foods, dips and bites with full recipes, make-ahead tips and a shopping list for 12 guests.",
+  "faqs": [
+    {
+      "a": "Yes, and you should. Sausage balls can be rolled and frozen raw up to a month ahead, the spinach dip can be mixed a day ahead and baked fresh, and brie bites can be assembled 4 hours ahead and kept chilled. Cold items like deviled eggs, marinated olives and veggie cups are all better made the day before.",
+      "q": "Can I make easy Christmas appetizers ahead of time?"
+    },
+    {
+      "a": "For an appetizers-only party, plan on 10 to 12 pieces per person, so about 220 pieces for 20 guests. That sounds like a lot, but three batches of sausage balls (120 pieces), a double spinach dip, 48 brie bites and a cheese board gets you there. If dinner follows, 4 to 6 pieces per person is plenty.",
+      "q": "How many easy Christmas appetizers do I need for 20 guests?"
+    },
+    {
+      "a": "Warm, cheesy, one-bite foods win every time: sausage balls, cranberry brie bites and pretzel Rolo bites are the three we never skip. Add one good dip with sturdy dippers and one cold option like caprese skewers, and you've covered every taste without overcomplicating things.",
+      "q": "What are the best Christmas finger foods for a party?"
+    },
+    {
+      "a": "Sausage balls freeze perfectly raw for up to 1 month — bake them from frozen at 190°C (375°F) for 25 to 28 minutes. Brie bites are better assembled fresh or a few hours ahead, since puff pastry loses its puff after freezing once baked. If you must freeze them, freeze unbaked and bake from frozen for 18 to 20 minutes.",
+      "q": "Can I freeze sausage balls and brie bites?"
+    }
+  ],
+  "from": "#DE7A3D",
+  "hero": {
+    "alt": "Christmas party appetizer spread with steaming spinach artichoke dip, sausage balls, cranberry brie bites and a cheese board by candlelight",
+    "src": "/img/a55-hero"
+  },
+  "images": [
+    {
+      "after": 2,
+      "img": {
+        "alt": "Golden sausage and cheddar balls on a ceramic platter with honey mustard dip, one broken open with melted cheese",
+        "caption": "Sausage balls freeze raw, so party day is just one tray in the oven.",
+        "src": "/img/a55-a"
+      }
+    },
+    {
+      "after": 4,
+      "img": {
+        "alt": "Christmas party board with caprese skewers, brie topped with cranberry sauce, pretzel bites, grapes and crackers by candlelight",
+        "caption": "Cold bites like caprese skewers and a cheese board fill the table while warm trays bake.",
+        "src": "/img/a55-b"
+      }
+    }
+  ],
+  "intro": "Easy Christmas appetizers are the first thing guests head for, and they're usually gone before the main course shows up. We've learned the hard way that a good party spread doesn't need twenty dishes. It needs a few warm, cheesy bites, one good dip, and a couple of cold finger foods you made the day before. This guide gives you three full recipes we make at our house every December, plus six more quick ideas, a shopping list for 12 guests, and a make-ahead plan so you're not stuck in the kitchen.",
+  "motif": "cookie",
+  "readTime": 10,
+  "sections": [
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Every party has that one tray that empties in ten minutes. In our house it's always something warm and cheesy, eaten standing up with a napkin in the other hand. The recipes below are built around that idea: real finger food, no forks required."
+        },
+        {
+          "t": "h3",
+          "text": "What guests actually eat first at a Christmas party"
+        },
+        {
+          "t": "p",
+          "text": "Warm dips and bite-size pastry go first, every single time. Cold platters get picked at more slowly, which fills the gaps later in the evening. A mix of both keeps the table looking full without you cooking all night."
+        },
+        {
+          "items": [
+            "Warm and cheesy: spinach artichoke dip, sausage balls, cranberry brie bites",
+            "Sweet and salty: pretzel Rolo bites, bacon-wrapped dates",
+            "Cold and fresh: caprese skewers, deviled eggs with a festive twist",
+            "One slow-cooker option: grape jelly meatballs that stay warm for hours"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "How many appetizers you need per person"
+        },
+        {
+          "t": "p",
+          "text": "This is where most people overbuy. Before a full dinner, plan on 4 to 6 pieces per person. If the appetizers ARE the party, like a Christmas Eve open house, plan on 10 to 12 pieces per person and add a cheese board."
+        },
+        {
+          "items": [
+            "Before dinner, 12 guests: about 60 pieces total (3 recipes is plenty)",
+            "Appetizers-only party, 12 guests: about 130 pieces (make all 9 ideas, double the sausage balls)",
+            "Kids under 10: count them as half a person, they mostly eat the pretzel bites",
+            "Always make 20% extra of the one warm dip — it goes faster than you think"
+          ],
+          "t": "ul"
+        }
+      ],
+      "heading": "Easy Christmas Appetizers That Always Disappear First"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "This is the dip people hover around. It's creamy, garlicky, and baked until the top goes golden and bubbly at the edges. We serve it with toasted baguette and sturdy tortilla chips, and we always make a double batch because one never survives the first hour."
+        },
+        {
+          "t": "h3",
+          "text": "Ingredients for spinach artichoke dip"
+        },
+        {
+          "items": [
+            "225 g (8 oz) cream cheese, softened at room temperature",
+            "120 g (1/2 cup) sour cream",
+            "60 g (1/4 cup) mayonnaise",
+            "140 g (5 oz) frozen chopped spinach, thawed and squeezed very dry",
+            "1 can (400 g / 14 oz) artichoke hearts, drained and roughly chopped",
+            "100 g (1 cup) shredded mozzarella",
+            "50 g (1/2 cup) grated Parmesan, plus 2 tablespoons for the top",
+            "2 garlic cloves, minced",
+            "1/2 teaspoon onion powder, 1/4 teaspoon black pepper, pinch of salt",
+            "To serve: 1 baguette sliced and toasted, plus tortilla chips"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "Step-by-step spinach artichoke dip method"
+        },
+        {
+          "items": [
+            "Heat the oven to 190°C (375°F). Lightly grease a 20 cm (8-inch) baking dish or oven-safe skillet.",
+            "Beat the cream cheese, sour cream and mayonnaise together until smooth. A hand mixer takes about 1 minute.",
+            "Stir in the spinach, artichokes, mozzarella, Parmesan, garlic and seasonings until evenly mixed.",
+            "Spread into the dish, sprinkle the extra Parmesan on top, and bake for 22 to 25 minutes until bubbling and lightly golden.",
+            "Rest for 5 minutes (it firms up a little), then serve warm with baguette slices and chips."
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "p",
+          "text": "The one step that matters most is squeezing the spinach dry. Wet spinach makes a watery dip, and there's no fixing it after baking. We press ours in a clean tea towel until barely any liquid comes out. The batch costs about $9 to $11 and feeds 10 to 12 people as part of a spread."
+        }
+      ],
+      "heading": "Spinach Artichoke Dip Everyone Asks About"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Sausage balls are the ultimate party bite: three ingredients, one bowl, and they taste good warm or at room temperature. We roll a big batch in early December and freeze them raw, so party day is just a matter of sliding a tray into the oven."
+        },
+        {
+          "t": "h3",
+          "text": "Ingredients for easy sausage balls"
+        },
+        {
+          "items": [
+            "450 g (1 lb) ground pork sausage, mild or hot",
+            "225 g (2 cups) shredded sharp cheddar",
+            "340 g (3 cups) baking mix, such as Bisquick",
+            "2 to 3 tablespoons milk, only if the mixture feels dry",
+            "Optional: 1/4 teaspoon garlic powder and a pinch of cayenne"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "Sausage balls method and freezer tips"
+        },
+        {
+          "items": [
+            "Heat the oven to 190°C (375°F) and line a large baking tray with parchment paper.",
+            "Mix the sausage, cheddar and baking mix with your hands until it just comes together. Add milk a spoon at a time only if it won't hold.",
+            "Roll into balls about 2.5 cm (1 inch) across. You should get 40 to 45 balls.",
+            "Bake for 20 to 22 minutes until deep golden and cooked through (74°C / 165°F inside).",
+            "To freeze raw: place the rolled balls on a tray for 1 hour, then bag them. Bake from frozen at 190°C for 25 to 28 minutes."
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "p",
+          "text": "Serve them with a quick honey-mustard dip: stir 60 g (1/4 cup) honey into 60 g (1/4 cup) Dijon mustard. The batch costs roughly $8 and takes 15 minutes of hands-on time. For heat lovers, hot sausage plus cayenne is the way to go."
+        }
+      ],
+      "heading": "Sausage Balls With Cheddar, Made Ahead"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "These look like something from a bakery case, but they're really just three things tucked into pastry cups. The cranberry sauce gives you that red-and-white Christmas look without any decorating skill at all. They're the first thing people photograph, and usually the first thing finished."
+        },
+        {
+          "t": "h3",
+          "text": "Ingredients for cranberry brie bites"
+        },
+        {
+          "items": [
+            "1 sheet (320 g) puff pastry, thawed but still cold",
+            "200 g (7 oz) brie, rind on, cut into 24 small cubes",
+            "120 g (1/2 cup) whole-berry cranberry sauce",
+            "2 tablespoons chopped pecans or walnuts",
+            "1 teaspoon fresh thyme leaves or chopped rosemary",
+            "A little flour for rolling"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "Cranberry brie bites method, plus easy swaps"
+        },
+        {
+          "items": [
+            "Heat the oven to 200°C (400°F) and grease a 24-hole mini muffin tin.",
+            "Roll the pastry on a floured surface into a 30 x 40 cm (12 x 16 inch) rectangle. Cut into 24 squares.",
+            "Press each square into the tin, add a cube of brie, then 1 teaspoon of cranberry sauce.",
+            "Sprinkle with pecans and thyme. Bake for 13 to 15 minutes until puffed and golden.",
+            "Cool in the tin for 5 minutes before lifting out — the cheese is molten at first."
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "p",
+          "text": "Swaps that work well: fig jam instead of cranberry, camembert instead of brie, or a tiny drizzle of honey after baking. Assemble the cups up to 4 hours ahead, keep them covered in the fridge, and bake right before guests arrive. One batch makes 24 bites for about $10."
+        }
+      ],
+      "heading": "Cranberry Brie Bites in Puff Pastry"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Once the three main recipes are covered, these six fill out the table without much extra work. Most take under 20 minutes, and a few need no cooking at all. Pick two or three and you've got a generous spread."
+        },
+        {
+          "t": "h3",
+          "text": "Five more Christmas finger foods in under 20 minutes"
+        },
+        {
+          "items": [
+            "Pretzel Rolo bites: place a Rolo on each square pretzel, warm at 150°C (300°F) for 3 minutes, press a pecan on top. Makes 40 in 10 minutes.",
+            "Bacon-wrapped dates: wrap pitted dates in half a slice of bacon, bake at 200°C (400°F) for 15 minutes until crisp. Sweet, salty, gone fast.",
+            "Caprese skewers: cherry tomato, mozzarella ball and basil on a cocktail stick, drizzle of balsamic glaze. Red, white and green with zero cooking.",
+            "Slow-cooker meatballs: 900 g frozen meatballs with 350 g grape jelly and 350 g chili sauce, 3 hours on low. Stays warm all evening.",
+            "Deviled eggs: yolks mashed with mayo, mustard and a pinch of paprika, topped with a tiny strip of roasted red pepper for colour."
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "Cold Christmas appetizers you can make the day before"
+        },
+        {
+          "t": "p",
+          "text": "Cold bites are your insurance policy. If the oven runs behind, guests still have something to eat. A simple cheese board counts too: two cheeses, grapes, crackers and nuts look festive with almost no effort."
+        },
+        {
+          "items": [
+            "Cheese board: brie, aged cheddar, grapes, crackers, mixed nuts (about $18 for 12 people)",
+            "Veggie cups: cucumber, carrot and pepper sticks in small cups with ranch at the bottom",
+            "Marinated olives: olives with orange zest, rosemary and olive oil, made 2 days ahead",
+            "Smoked salmon blinis: store-bought blinis, cream cheese, salmon, dill — assembled in 10 minutes"
+          ],
+          "t": "ul"
+        }
+      ],
+      "heading": "More Easy Christmas Appetizers for a Party Crowd"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The secret to enjoying your own party is doing the fiddly work early. Everything here can be prepped ahead in some form, so the hour before guests arrive is mostly baking trays and setting out plates."
+        },
+        {
+          "t": "h3",
+          "text": "Two-day make-ahead plan for Christmas appetizers"
+        },
+        {
+          "items": [
+            "Two days before: shop for everything, marinate the olives, roll and freeze the sausage balls.",
+            "One day before: mix the spinach dip (keep unbaked, covered, in the fridge), make the deviled egg filling, wash and cut vegetables.",
+            "Party morning: assemble the brie bites and keep them chilled; set out serving plates, napkins and toothpicks.",
+            "One hour before: start the meatballs in the slow cooker; bake the dip and sausage balls.",
+            "As guests arrive: bake the brie bites last so they're warm and puffed when people walk in."
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "h3",
+          "text": "Shopping list for 12 guests, with rough prices"
+        },
+        {
+          "items": [
+            "Dairy: cream cheese, sour cream, mozzarella, Parmesan, cheddar, brie — about $16",
+            "Meat: 450 g pork sausage, 900 g frozen meatballs, 1 pack bacon — about $14",
+            "Produce: spinach, garlic, cherry tomatoes, basil, grapes, cucumber, carrots — about $11",
+            "Pantry: baking mix, puff pastry, cranberry sauce, pretzels, Rolos, pecans, crackers, chips — about $17",
+            "Total: roughly $58 to $65 for a full appetizers-only spread for 12"
+          ],
+          "t": "ul"
+        }
+      ],
+      "heading": "A Simple Make-Ahead Party Timeline"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "A little food-safety common sense keeps the evening stress-free. Hot food should stay hot and cold food cold, and nothing perishable should sit out for more than 2 hours. Small trays refilled from the fridge look fresher than one giant platter anyway."
+        },
+        {
+          "t": "h3",
+          "text": "Keep hot appetizers hot and cold ones cold"
+        },
+        {
+          "items": [
+            "Use the slow cooker on warm for meatballs and a second small one for the dip if you have it",
+            "Set cold platters over a tray of ice, or put out half and refill after an hour",
+            "Reheat sausage balls at 175°C (350°F) for 8 minutes to crisp them back up",
+            "Brie bites are best within 30 minutes of baking — bake a second tray halfway through if needed"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "Christmas appetizer leftovers worth saving"
+        },
+        {
+          "t": "p",
+          "text": "Leftover spinach dip is wonderful stirred into pasta or spread on a turkey sandwich. Sausage balls freeze beautifully cooked — reheat them straight from frozen for a quick snack. Brie bites don't keep as well, so plan on those being finished on the night. Most leftovers keep 3 days in sealed containers."
+        }
+      ],
+      "heading": "Serving, Storing and Leftover Ideas"
+    }
+  ],
+  "slug": "easy-christmas-appetizers",
+  "subcategory": "Appetizers",
+  "title": "Easy Christmas Appetizers for a Party: 9 Crowd-Pleasing Finger Foods, Dips & Bites",
+  "to": "#A83E1B"
+}
+  ),
+  P(
+{
   "bannerTitle": "Whimsical Christmas Decor Ideas",
   "category": "home-decor",
   "date": "2026-12-01",
