@@ -16,6 +16,17 @@ export type VideoEntry = {
 
 export const VIDEOS: VideoEntry[] = [
   {
+    slug: "crepe-paper-spring-flower-bouquet",
+    title: "DIY Paper Flower Bouquet – Beautiful Spring Craft Idea",
+    description: "Create a lasting spring bouquet from colorful crepe paper — handmade flowers that make thoughtful gifts and cheerful home decorations.",
+    category: "diy-crafts",
+    topic: "Spring paper crafts",
+    articleSlug: "crepe-paper-spring-flower-bouquet",
+    poster: "/img/a52-a",
+    durationSec: 30,
+    date: "2026-12-01",
+  },
+  {
     slug: "floral-air-dry-clay-trinket-dishes",
     title: "DIY Floral Clay Trinket Dishes – Easy Handmade Decor",
     description: "Make elegant floral jewelry dishes with air-dry clay and simple tools — a creative handmade gift for birthdays, Mother's Day and spring celebrations.",

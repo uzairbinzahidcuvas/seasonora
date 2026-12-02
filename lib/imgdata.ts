@@ -168,6 +168,15 @@ import a50C from "./imgdata/a50-c";
 import a51Hero from "./imgdata/a51-hero";
 import a51A from "./imgdata/a51-a";
 import a51B from "./imgdata/a51-b";
+import a52Hero from "./imgdata/a52-hero";
+import a52A from "./imgdata/a52-a";
+import a52B from "./imgdata/a52-b";
+import a53Hero from "./imgdata/a53-hero";
+import a53A from "./imgdata/a53-a";
+import a53B from "./imgdata/a53-b";
+import a54Hero from "./imgdata/a54-hero";
+import a54A from "./imgdata/a54-a";
+import a54B from "./imgdata/a54-b";
 import a34Hero from "./imgdata/a34-hero";
 import a34A from "./imgdata/a34-a";
 import a34B from "./imgdata/a34-b";
@@ -358,6 +367,15 @@ export const IMAGES: Record<string, string> = {
   "a51-hero": a51Hero,
   "a51-a": a51A,
   "a51-b": a51B,
+  "a52-hero": a52Hero,
+  "a52-a": a52A,
+  "a52-b": a52B,
+  "a53-hero": a53Hero,
+  "a53-a": a53A,
+  "a53-b": a53B,
+  "a54-hero": a54Hero,
+  "a54-a": a54A,
+  "a54-b": a54B,
   "a34-hero": a34Hero,
   "a34-a": a34A,
   "a34-b": a34B,

@@ -92,6 +92,868 @@ export type Post = {
 const P = (o: Post) => o;
 
 export const POSTS: Post[] = [
+  P(
+{
+  "bannerTitle": "Whimsical Christmas Decor Ideas",
+  "category": "home-decor",
+  "date": "2026-12-01",
+  "excerpt": "Whimsical Christmas decor ideas are having a big year — soft pink, berry tones, paper stars and colourful baubles for a happy, playful home. Full guide inside.",
+  "faqs": [
+    {
+      "a": "Whimsical Christmas decor is a playful, colourful take on Christmas decorating. It mixes soft pink and deep berry tones with paper stars, paper chains, honeycomb balls, colourful baubles and fresh greenery. The mood is happy and handmade rather than formal, and searches for it on Pinterest are up more than 800% this year.",
+      "q": "What are whimsical Christmas decor ideas?"
+    },
+    {
+      "a": "Start with a calm base of cream or deep green, then layer soft blush pink and berry red on top. Add small touches of gold, champagne or powder blue for sparkle. Picking three main colours and repeating them around the room keeps the look playful without tipping into chaos.",
+      "q": "What colours work best for whimsical Christmas decor ideas?"
+    },
+    {
+      "a": "Yes — it's one of the best looks for apartments and small rooms. Paper stars hang in windows, paper chains drape over shelves, and a small tabletop tree gives you the full effect without using floor space. Everything folds flat for storage too, which helps if cupboard space is tight.",
+      "q": "Is whimsical Christmas decor good for small spaces?"
+    },
+    {
+      "a": "A starter kit costs roughly £30–50: paper stars, honeycomb balls, a box of pink and berry baubles, a few bottle brush trees and a roll of velvet ribbon. Paper decorations do most of the visual work, so this is one of the cheapest Christmas looks to copy.",
+      "q": "How much does whimsical Christmas decor cost?"
+    }
+  ],
+  "from": "#4E7D46",
+  "hero": {
+    "alt": "Living room with a pink-and-berry Christmas tree, paper stars in the window and a paper chain over the fireplace",
+    "src": "/img/a54-hero"
+  },
+  "images": [
+    {
+      "after": 2,
+      "img": {
+        "alt": "Cream, pink and berry paper stars hanging in a sunny window",
+        "caption": "Paper stars in cream, blush and berry catch the afternoon light.",
+        "src": "/img/a54-a"
+      }
+    },
+    {
+      "after": 4,
+      "img": {
+        "alt": "Christmas table centrepiece with pink candles, honeycomb balls and bottle brush trees",
+        "caption": "Pink candles and honeycomb balls make the table feel playful.",
+        "src": "/img/a54-b"
+      }
+    }
+  ],
+  "intro": "Whimsical Christmas decor ideas are everywhere this year, and honestly, it's easy to see why. After a few seasons of very serious, very beige Christmases, people want colour and a bit of playfulness back. Searches for this look on Pinterest are up more than 800% compared with last year, which tells you how many of us are ready for something lighter. The good news? This is one of the cheapest styles to copy. Paper stars, paper chains and honeycomb balls cost very little, fold flat for storage, and look lovely against a green tree or a plain wall. In this guide we'll walk through the colours, the tree, the windows, the table and the small corners, with real prices and simple steps you can copy this weekend.",
+  "motif": "tree",
+  "readTime": 10,
+  "sections": [
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Think of the Christmas you remember from childhood, but with better colour sense. Soft pink sits next to deep berry red. Paper decorations hang beside fresh greenery. Nothing matches perfectly, and that's the point — the room feels collected and happy instead of styled within an inch of its life."
+        },
+        {
+          "t": "h3",
+          "text": "The colours behind the whimsical Christmas look"
+        },
+        {
+          "t": "p",
+          "text": "The base stays calm so the playful parts can shine. Most rooms we're seeing start with cream walls or a deep green tree, then layer colour on top in small, repeated doses. If you pick three colours and repeat them around the room, the whole thing holds together."
+        },
+        {
+          "items": [
+            "Soft blush pink and ballet pink — the lead colour this year",
+            "Deep berry, cranberry and wine red for warmth and contrast",
+            "Cream and warm white to keep everything light",
+            "Touches of gold, champagne or powder blue as a sparkle accent",
+            "Fresh green from cedar, pine or eucalyptus garlands"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "The pieces people are searching for most"
+        },
+        {
+          "t": "p",
+          "text": "Paper is the star of this trend. Scandi-style paper stars, honeycomb balls and old-fashioned paper chains show up in almost every photo, along with pink bottle brush trees and vintage-style colourful baubles. None of it is expensive, and most of it stores flat in a shoebox come January."
+        }
+      ],
+      "heading": "What Whimsical Christmas Decor Ideas Look Like in 2026"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "Your tree does most of the talking in this look, so it's worth slowing down here. A plain green tree works beautifully — you don't need a pink flocked tree to get the effect, though a pink tree does look gorgeous if you already own one."
+        },
+        {
+          "t": "h3",
+          "text": "Pink Christmas tree decorating, step by step"
+        },
+        {
+          "items": [
+            "Put warm white fairy lights on first, working from the bottom up. Warm light keeps pink looking soft instead of sugary.",
+            "Hang your paper stars and honeycomb balls next, spaced evenly, so they stand out against the branches.",
+            "Add the largest pink and berry baubles, then fill the gaps with smaller gold and cream ornaments.",
+            "Drape pink velvet or satin ribbon in loose waves from top to bottom — about 5 metres for a 6ft tree.",
+            "Tuck in a paper chain or two near the branch tips, and finish with a big velvet bow instead of a traditional topper."
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "h3",
+          "text": "Colourful baubles and vintage-style ornaments"
+        },
+        {
+          "t": "p",
+          "text": "Mixing sizes is what makes a tree look full. We like roughly 30 baubles on a 6ft tree: 10 large (8cm), 12 medium (6cm) and 8 small (4cm). Vintage-style glass baubles in pink, berry and gold give that collected feel, and charity shops are full of them in November for a pound or two each."
+        }
+      ],
+      "heading": "Whimsical Christmas Tree Decorating Ideas That Actually Work"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "If you only try one thing from this guide, make it paper stars in the window. They're light, they're cheap, and when the afternoon sun comes through them the whole room glows. We hung three in our kitchen window last year and kept them up until February."
+        },
+        {
+          "t": "h3",
+          "text": "Paper stars for windows and shelves"
+        },
+        {
+          "items": [
+            "One oversized star (40–50cm) fills a window corner without taking up any floor space",
+            "A cluster of three smaller stars (20–30cm) at different heights looks lovely above a sofa or bed",
+            "Hang them on thin clear thread so they seem to float",
+            "Cream and blush stars suit most rooms; add one berry star for contrast"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "Paper chains with a playful twist"
+        },
+        {
+          "t": "p",
+          "text": "Paper chains are back, and the 2026 version uses mixed patterns instead of plain strips. Cut strips about 2.5cm wide and 20cm long from wrapping paper offcuts, loop and glue. A 3-metre chain takes about 60 links and half an hour in front of the TV. Drape one along a shelf edge, across a doorway, or swagged over the mantel."
+        }
+      ],
+      "heading": "Paper Star Decorations and Paper Chains for Windows"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The living room is where this look really sings, because you can spread the colour around instead of concentrating it all on the tree. Repeat your pink and berry three or four times — cushions, a throw, candles, a bowl of baubles — and the room feels tied together."
+        },
+        {
+          "t": "h3",
+          "text": "Bottle brush trees and small tabletop touches"
+        },
+        {
+          "items": [
+            "Group 3–5 pink and berry bottle brush trees (10–20cm) on the mantel or a side table",
+            "Fill a shallow bowl or tray with spare baubles and two honeycomb balls",
+            "Swap two cushion covers for blush velvet ones — about £8–12 each online",
+            "Add a cream knit throw over the sofa arm to soften the colours",
+            "Pink taper candles in brass holders give you colour and candlelight in one go"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "Garlands with greenery and colour tucked in"
+        },
+        {
+          "t": "p",
+          "text": "A plain cedar or pine garland along the mantel becomes whimsical the moment you tuck things into it: a few colourful baubles, small honeycomb balls, and a paper chain woven loosely through. Keep it loose and a bit uneven — tidy garlands read formal, and formal is the opposite of this look."
+        }
+      ],
+      "heading": "Pink Christmas Decor Ideas for the Living Room"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "The table is the easiest place to go playful, because everything is small and nothing has to last beyond dinner. A cream tablecloth keeps it light, and then you can have fun down the middle."
+        },
+        {
+          "t": "h3",
+          "text": "A playful Christmas table centrepiece"
+        },
+        {
+          "items": [
+            "Lay a cream or pale pink runner down the centre of the table.",
+            "Place a low garland or a row of greenery sprigs along the runner.",
+            "Tuck in pink and berry baubles, mini bottle brush trees and a few honeycomb balls.",
+            "Add three taper candles in mixed heights for warm light.",
+            "Scatter a handful of paper stars or wrapped sweets as the finishing touch."
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "h3",
+          "text": "Small details guests actually notice"
+        },
+        {
+          "t": "p",
+          "text": "Candy-cane striped napkins, pink crackers, and place cards tied with thin velvet ribbon all cost very little but get photographed a lot. If you're short on time, crackers and candles alone will carry the look."
+        }
+      ],
+      "heading": "Whimsical Christmas Table Decor Ideas"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "This trend suits small homes beautifully, because the decorations are light, flat and mostly hang or sit on shelves. You don't need floor space for a big tree to get the full effect."
+        },
+        {
+          "t": "h3",
+          "text": "Small-space Christmas decorating that doesn't clutter"
+        },
+        {
+          "items": [
+            "A 60cm tabletop tree on a sideboard, dressed with paper stars and mini baubles",
+            "Paper stars in the window instead of a floor-standing decoration",
+            "A paper chain along the top of a bookshelf or across a doorway",
+            "One garland with baubles tucked in, used as your single statement piece",
+            "A tiered tray of tiny trees, baubles and wrapped sweets on the coffee table"
+          ],
+          "t": "ul"
+        },
+        {
+          "t": "h3",
+          "text": "Budget-friendly whimsical Christmas shopping list"
+        },
+        {
+          "t": "p",
+          "text": "Here's what a starter version of this look costs if you're buying everything new. Paper decorations do most of the work, which is why the total stays low."
+        },
+        {
+          "items": [
+            "Paper stars, pack of 6 mixed sizes: £6–10",
+            "Honeycomb balls, pack of 12: £5–8",
+            "Pink and berry baubles, box of 24 shatterproof: £8–12",
+            "Bottle brush trees, set of 5: £7–10",
+            "Pink velvet ribbon, 5m roll: £4–6",
+            "Paper chain kit or wrapping paper offcuts: £0–4",
+            "Total starter kit: roughly £30–50"
+          ],
+          "t": "ul"
+        }
+      ],
+      "heading": "Whimsical Christmas Decor for Small Spaces and Apartments"
+    },
+    {
+      "blocks": [
+        {
+          "t": "p",
+          "text": "You don't need to redo the whole house. Pick one corner, give it the pink-and-paper treatment, and live with it for a few days. Most people find the look grows on them and spreads room by room."
+        },
+        {
+          "t": "h3",
+          "text": "Three easy weekend projects"
+        },
+        {
+          "items": [
+            "Hang three paper stars in your sunniest window at different heights (15 minutes).",
+            "Make a 3-metre paper chain from wrapping paper offcuts and drape it over the mantel or a shelf (30 minutes).",
+            "Restyle your tree with pink baubles and a velvet bow topper, moving any clashing ornaments to a bowl on the table (45 minutes)."
+          ],
+          "t": "ol"
+        },
+        {
+          "t": "h3",
+          "text": "Storing paper decorations for next year"
+        },
+        {
+          "t": "p",
+          "text": "Paper stars and honeycomb balls fold flat, so storage is easy: slip them into a large envelope or a flat box with a sheet of tissue between each one. Keep them somewhere dry, and they'll come out next December looking just as good. That's the quiet genius of this trend — it's pretty, it's cheap, and it takes up almost no room in the loft."
+        }
+      ],
+      "heading": "Whimsical Christmas Decor Ideas to Try This Weekend"
+    }
+  ],
+  "slug": "whimsical-christmas-decor-ideas",
+  "subcategory": "Living Room",
+  "title": "Whimsical Christmas Decor Ideas 2026: Playful Pink, Paper Stars & Colourful Baubles for a Joyful Home",
+  "to": "#243B24"
+}
+  ),
+  P(
+  {
+    "bannerTitle": "Cozy Christmas Bedroom Ideas",
+    "category": "home-decor",
+    "date": "2026-12-01",
+    "excerpt": "Christmas bedroom decor ideas that work in a real bedroom: cozy bedding, a lit garland on the headboard, warm fairy lights and a mini tree in the corner.",
+    "faqs": [
+      {
+        "a": "Start with the bed, then light, then green. Swap in flannel or plaid bedding, drape one lit garland across the headboard, and add a fairy light curtain behind the bed. That's three moves and the room already feels festive. A small pencil tree in the corner finishes it. Skip the extra figurines and tabletop clutter \u2014 in a small room, three strong pieces beat ten small ones every time.",
+        "q": "What are the best Christmas bedroom decor ideas for a small bedroom?"
+      },
+      {
+        "a": "You can do a full look for $60 to $120 if you shop smart. Pillow covers run $8 to $15 a pair, a throw is $20 to $35, a 6-foot garland is $15 to $30, and a string of warm fairy lights is $8 to $12. The mini tree is the priciest piece at $25 to $60. Buy the bedding and lights first \u2014 they make the biggest difference \u2014 and add the tree next year if the budget is tight.",
+        "q": "How much do Christmas bedroom decor ideas cost for one room?"
+      },
+      {
+        "a": "Faux wins in a bedroom, honestly. Real cedar smells lovely for about a week, then it dries out, drops needles on your pillows and becomes a fire risk near warm lights. A good faux garland looks just as full, you can bend it to fit the headboard, and it packs away in a bag for next year. If you miss the smell, tuck a few fresh sprigs in a vase on the nightstand instead.",
+        "q": "Should I use real or faux garland in the bedroom?"
+      },
+      {
+        "a": "The weekend after Thanksgiving is the sweet spot for most people \u2014 late enough to feel special, early enough to enjoy it for a full month. If you love the look, there's no rule against starting the first weekend of November. Take it down in the first week of January, and keep the bedding and lights up a few days longer if the room feels bare without them.",
+        "q": "When should I put up Christmas bedroom decor?"
+      }
+    ],
+    "from": "#4E7D46",
+    "hero": {
+      "alt": "Cozy Christmas bedroom with red plaid bedding, a lit garland across the headboard and a decorated tree with gifts beside the bed",
+      "src": "/img/a53-hero"
+    },
+    "images": [
+      {
+        "after": 2,
+        "img": {
+          "alt": "Lit pine garland with red baubles and warm fairy lights draped across a tufted headboard above red plaid bedding",
+          "caption": "One lit garland on the headboard does more than a whole shelf of small decorations.",
+          "src": "/img/a53-a"
+        }
+      },
+      {
+        "after": 4,
+        "img": {
+          "alt": "Decorated Christmas tree with red and gold ornaments and wrapped gifts beside a white bed with a lit garland behind the pillows",
+          "caption": "A decorated tree beside the bed, gifts underneath and a lit garland behind the pillows \u2014 Christmas, right where you wake up.",
+          "src": "/img/a53-b"
+        }
+      }
+    ],
+    "intro": "Most of us decorate the living room for Christmas and forget the bedroom completely. Then December nights feel a bit flat \u2014 you come home to a glowing tree downstairs and a plain, dark room upstairs. These Christmas bedroom decor ideas fix that without a big budget or a weekend of work. The trick is to start with the bed, then add light, then add green. Do those three things in that order and the room comes together fast. Everything below works in a real bedroom \u2014 small rooms and rentals included \u2014 and most of it packs flat for next year.",
+    "motif": "tree",
+    "readTime": 10,
+    "sections": [
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Before you buy a single thing, pick a palette. Two colours and one metal, that's it. Every idea below works with any palette, but mixing random reds, silvers, golds and blues is what makes a room look cluttered instead of cozy."
+          },
+          {
+            "t": "h3",
+            "text": "The three palettes that work best in a bedroom"
+          },
+          {
+            "items": [
+              "Classic red, green and gold \u2014 the warmest look, and the easiest to shop for",
+              "Cream, soft green and brass \u2014 calm and a little Scandinavian, great for small rooms",
+              "Burgundy, velvet and gold \u2014 the 2026 Opera look, rich and romantic with candlelight"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "We went with burgundy and gold in our own bedroom this year because the room already had dark wood furniture, and the deep red just sat right against it. Pick the one that fits what you already own \u2014 you shouldn't have to repaint a room to decorate it for Christmas."
+          },
+          {
+            "t": "h3",
+            "text": "Stick to it everywhere"
+          },
+          {
+            "t": "p",
+            "text": "Once you've picked, run the same colours through the bedding, the pillows, the garland ribbon and the tree ornaments. It doesn't have to match perfectly \u2014 close enough is fine. The point is that your eye reads one story when it walks in, not five."
+          }
+        ],
+        "heading": "Pick your Christmas bedroom palette first"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "The bed is the biggest thing in the room, so it does most of the work. Swap the bedding and you've already done half the decorating. Flannel sheets are the move here \u2014 they feel warm on cold nights and they look the part too."
+          },
+          {
+            "t": "h3",
+            "text": "The layering order that looks styled, not stuffed"
+          },
+          {
+            "items": [
+              "Start with flannel sheets in a solid colour or a quiet plaid \u2014 $25 to $45 for a full set",
+              "Add a duvet or quilt in your second palette colour, folded back at the top third",
+              "Lay a chunky knit or faux fur throw across the foot of the bed",
+              "Finish with two or three pillows in front of your sleeping pillows, not six"
+            ],
+            "t": "ol"
+          },
+          {
+            "t": "p",
+            "text": "That last point matters more than it sounds. A bed buried under eight pillows looks great in a photo and drives you mad every night when you have to move them all. Two or three is the sweet spot."
+          },
+          {
+            "t": "h3",
+            "text": "What to buy, and what to skip"
+          },
+          {
+            "items": [
+              "Buy: pillow covers, not new pillows \u2014 $8 to $15 a pair, and they store flat",
+              "Buy: one good throw you'll use all winter, not a Christmas-only one",
+              "Skip: matching bedroom sets \u2014 they look stiff, and you pay for pieces you don't need",
+              "Skip: sequins and glitter bedding \u2014 it sheds everywhere and itches"
+            ],
+            "t": "ul"
+          }
+        ],
+        "heading": "Christmas bedroom decor starts with the bedding"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "If you only do one thing from this whole guide, do this. A garland across the headboard changes the whole room in ten minutes, and it costs less than a takeaway dinner. Cedar or pine both work \u2014 pick whichever looks fuller in the shop."
+          },
+          {
+            "t": "h3",
+            "text": "The 10-minute headboard garland"
+          },
+          {
+            "items": [
+              "Drape a 6-foot garland across the top of the headboard so it dips slightly in the middle",
+              "Weave a string of 50 warm-white fairy lights through it, battery pack hidden behind a pillow",
+              "Tie two oversized velvet bows at the ends \u2014 burgundy or forest green, with the tails hanging down",
+              "Tuck in three or four pinecones and a few dried orange slices for texture"
+            ],
+            "t": "ol"
+          },
+          {
+            "t": "p",
+            "text": "Use wide ribbon to hang it, looped over small hooks or command hooks on the wall behind. The ribbon becomes part of the look, so don't hide it. A battery pack with a timer is worth the extra few dollars \u2014 set it for 6 pm to 11 pm and forget about it."
+          },
+          {
+            "t": "h3",
+            "text": "What you need"
+          },
+          {
+            "items": [
+              "6-foot faux garland \u2014 $15 to $30",
+              "50-count warm-white fairy lights with timer \u2014 $8 to $12",
+              "2 yards of wide velvet ribbon \u2014 $5 to $8",
+              "A few pinecones and dried orange slices \u2014 free from the garden, or $5 a bag"
+            ],
+            "t": "ul"
+          }
+        ],
+        "heading": "Drape garland across the headboard"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Bedrooms should glow, not glare. One ceiling light on full blast kills the mood instantly, so the goal is low, warm light in a few places instead of one bright light overhead. Warm white is the key \u2014 cool white fairy lights make a bedroom feel like an office."
+          },
+          {
+            "t": "h3",
+            "text": "Where the light goes in a Christmas bedroom"
+          },
+          {
+            "items": [
+              "A fairy light curtain behind the bed \u2014 the single biggest effect for about $12",
+              "A string of lights wound through the headboard garland",
+              "Two flameless LED pillar candles on the nightstand or dresser",
+              "The mini tree's own lights, which double as a night light"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "Fairy light curtains are the trick everyone asks about. You hang a sheer curtain panel behind the bed, drape the lights behind it, and the whole wall glows. It takes fifteen minutes, it needs two small hooks, and it photographs beautifully \u2014 which is probably why it's all over Pinterest this year."
+          },
+          {
+            "t": "h3",
+            "text": "Keep it safe while you sleep"
+          },
+          {
+            "t": "p",
+            "text": "Use LED lights only, never old-style bulbs that get hot. Keep real candles out of the bedroom entirely \u2014 flameless pillars look just as good and you can fall asleep with them on. Put the lights on a timer so they switch off by themselves, and keep cords tucked behind furniture where you won't trip on them in the dark."
+          }
+        ],
+        "heading": "Add warm light, not bright light"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A full-size tree in a bedroom is too much for most rooms, but a slim pencil tree is just right. It tucks into a corner, it doesn't block the door, and it still gives you that little glow when you wake up in the morning."
+          },
+          {
+            "t": "h3",
+            "text": "Picking the right tree for your room"
+          },
+          {
+            "items": [
+              "Pencil tree, 4 to 5 feet \u2014 best for small rooms and corners, $25 to $45",
+              "Slim flocked tree, 5 to 6 feet \u2014 the snowy look, $40 to $60",
+              "Tabletop tree, 2 to 3 feet \u2014 sits on a dresser or desk, $15 to $25",
+              "Leave 30 inches of walking space between the tree and the foot of the bed"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "Measure the corner before you shop. A tree that looks small in the store can swallow a bedroom corner once it's fluffed out, so check the width on the box, not just the height."
+          },
+          {
+            "t": "h3",
+            "text": "Decorating a bedroom tree in 20 minutes"
+          },
+          {
+            "items": [
+              "Fluff the branches from the bottom up, pulling tips out and slightly down",
+              "Wrap warm-white lights from the bottom, weaving in and out of the branches",
+              "Hang ornaments in your palette colours \u2014 20 to 30 is plenty for a pencil tree",
+              "Top it with a simple star or one big velvet bow, and add a small tree skirt or basket"
+            ],
+            "t": "ol"
+          },
+          {
+            "t": "p",
+            "text": "Keep the ornaments light \u2014 glass baubles look lovely but they break when they fall on a hard floor at 2 am. Shatterproof ornaments are the sensible choice here, and honestly, nobody can tell the difference once the lights are on."
+          }
+        ],
+        "heading": "Tuck a mini tree into the corner"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Once the bed, the garland and the tree are in place, the small swaps are what make it feel finished. These are the cheapest moves in the whole guide, and they're the ones guests actually notice when they peek in."
+          },
+          {
+            "t": "h3",
+            "text": "Five swaps that cost the least"
+          },
+          {
+            "items": [
+              "Christmas pillow covers on the pillows you already own \u2014 $8 to $15",
+              "A plaid throw at the foot of the bed \u2014 $20 to $35",
+              "A small wreath above the bed or on the bedroom door \u2014 $12 to $20",
+              "Festive hand towel in the en-suite, plus a candle on the vanity",
+              "A wooden tray on the bed with a candle, pine sprigs and two pinecones"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "The bed tray is my favourite of the five. It costs almost nothing \u2014 a tray you already own, a candle, a few sprigs from the garden \u2014 and it makes the bed look like a hotel room. Just remember to move it before you climb in."
+          },
+          {
+            "t": "h3",
+            "text": "One thing to leave alone"
+          },
+          {
+            "t": "p",
+            "text": "Don't decorate the window with clings or fake snow unless you love cleaning glass in January. A simple garland across the top of the window frame gives you the same festive feel and comes down in seconds."
+          }
+        ],
+        "heading": "Swap pillows, throws and the small stuff"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Here's the honest total for a full Christmas bedroom: bedding and pillow covers $40 to $60, garland and lights $25 to $40, a pencil tree $25 to $45, and the small swaps $20 to $30. That's $110 to $175 all in \u2014 and most of it comes back out next year, so the second Christmas costs almost nothing."
+          },
+          {
+            "t": "h3",
+            "text": "A weekend plan that actually works"
+          },
+          {
+            "items": [
+              "Friday night: order or pick up the bedding, garland and lights \u2014 one shop run",
+              "Saturday morning: swap the bedding, hang the garland, drape the lights",
+              "Saturday afternoon: set up the tree and do the small swaps",
+              "Sunday: live with it for a day, then move anything that feels crowded"
+            ],
+            "t": "ol"
+          },
+          {
+            "t": "p",
+            "text": "That last step is the one people skip. Sit on the bed, look around, and take away one thing. Rooms always look better with one less decoration than you think they need."
+          },
+          {
+            "t": "h3",
+            "text": "Packing it away in January"
+          },
+          {
+            "items": [
+              "Roll the garland into a bag, not a box \u2014 it keeps its shape better",
+              "Keep pillow covers and throws in one labelled bag with the lights",
+              "Store the tree upright in a corner of the garage if you have the space",
+              "Write the palette on the bag so next year you know what matches"
+            ],
+            "t": "ul"
+          }
+        ],
+        "heading": "The budget, the weekend plan, and packing it away"
+      }
+    ],
+    "slug": "christmas-bedroom-decor-ideas",
+    "subcategory": "Bedroom",
+    "title": "Christmas Bedroom Decor Ideas: Cozy Bedding, Fairy Lights & Garland for a Festive Bedroom",
+    "to": "#243B24"
+  }
+  ),
+  P({
+    "bannerTitle": "Crepe Paper Spring Bouquet",
+    "category": "diy-crafts",
+    "date": "2026-12-01",
+    "excerpt": "Crepe paper spring flower bouquets turn a few sheets of pastel paper into flowers that never wilt, never need water and never drop petals on the table. Four easy steps, a handful of cheap supplies, and a bouquet that looks like it came from a florist.",
+    "faqs": [
+      {
+        "a": "Months, easily \u2014 and often a full year or more if you keep it out of direct sun and damp air. The paper holds its colour and shape as long as it stays dry, so a bouquet made in March still looks fresh in June. The only real enemies are sunlight, which fades pastels, and humidity, which makes the paper go soft. Keep it on a mantel or a shelf away from the window and it will outlast every fresh bunch you buy.",
+        "q": "How long does a crepe paper spring flower bouquet last?"
+      },
+      {
+        "a": "Buy the stretchy crepe paper sold in rolls at a craft shop \u2014 the kind with a fine crinkled texture \u2014 not flat tissue paper, which tears the moment you pull it. Heavyweight crepe paper, sometimes sold as Italian crepe, holds a cupped shape best and comes in the softest pastels. Check the grain before you cut: the paper should stretch when you pull it across the roll, and your petals should be cut with the grain running from base to tip.",
+        "q": "What kind of crepe paper works best for a crepe paper spring flower bouquet?"
+      },
+      {
+        "a": "Yes \u2014 the cutting and shaping are perfect for kids, and stretching the petals is satisfying at any age. An adult should handle the wire bending, since the cut ends are sharp, and younger kids will need help wrapping the tape neatly around the stems. Use safety scissors, pick bright colours, and let each child make one flower for the bouquet \u2014 a bunch of nine flowers is a lovely family project for a rainy spring afternoon.",
+        "q": "Can kids make a crepe paper spring flower bouquet?"
+      },
+      {
+        "a": "No \u2014 and that is the best part. The flowers are paper, so there is no vase water to change, no cloudy glass and no stems going slimy. You can display the bouquet in a dry vase, a jar or even a basket, and tie the stems with ribbon instead of standing them in water. If you do use a glass vase, leave it empty \u2014 water would soak straight into the paper stems.",
+        "q": "Do crepe paper spring flower bouquets need water?"
+      }
+    ],
+    "from": "#4E8FB8",
+    "hero": {
+      "alt": "Handmade pastel crepe paper bouquet with pink tulips, lavender blossoms and yellow flowers tied with cream ribbon in a glass vase on a bright spring table",
+      "src": "/img/a52-hero"
+    },
+    "images": [
+      {
+        "after": 3,
+        "img": {
+          "alt": "Handmade pastel crepe paper bouquet of pink tulips, lavender blossoms and yellow flowers tied with a cream ribbon bow in a bright spring room",
+          "caption": "Pink tulips, lavender and yellow \u2014 the classic spring mix, tied with cream ribbon.",
+          "src": "/img/a52-a"
+        }
+      },
+      {
+        "after": 5,
+        "img": {
+          "alt": "Handmade pastel crepe paper flower bouquet with pink tulips and lavender on a white windowsill beside scissors and loose crepe paper petals",
+          "caption": "A windowsill, a pair of scissors and a few loose petals \u2014 the finished bouquet styles itself.",
+          "src": "/img/a52-b"
+        }
+      }
+    ],
+    "intro": "Crepe paper spring flower bouquets are the kind of project that makes a whole room feel like spring arrived early. You start with a few sheets of pastel crepe paper, some floral wire and a pair of scissors, and an hour later you have a bunch of pink tulips, lavender blossoms and yellow flowers that will never wilt, never need water and never drop petals on the table. There is no special skill involved \u2014 if you can cut a paper shape and twist a wire, you can make one of these. We made ours in soft pastels for a spring mantel, and they turned out so well we have kept a bouquet on the dining table ever since. This guide walks you through all four steps, from cutting the petals to tying the finished bouquet, plus the small tricks that keep your flowers full and your stems neat.",
+    "motif": "snow",
+    "readTime": 10,
+    "sections": [
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Fresh flowers are lovely for about a week, then they droop, the water goes cloudy and you are sweeping petals off the floor. A paper bouquet skips all of that. It stays bright for months, it costs a few dollars in supplies, and you can make it in exactly the colours your room needs instead of whatever the florist has in stock. Crepe paper is the right material for it because it stretches \u2014 you can cup a flat petal into a curve with your thumbs, and it holds the shape. That little bit of stretch is what makes paper flowers look like flowers instead of flat cut-outs."
+          },
+          {
+            "t": "h3",
+            "text": "Cheap, quick and easy to make in a batch"
+          },
+          {
+            "t": "p",
+            "text": "The other reason we keep coming back to this project is how little it asks of you. There is no drying time, no glue gun and no waiting for paint to dry. The hands-on work takes about an hour for a full bouquet, and once you have made one flower the rest go fast \u2014 the same four steps, repeated with different colours. They make lovely gifts too \u2014 a handmade bouquet in a glass vase is a Mother's Day present that looks far more thoughtful than a bunch of shop flowers."
+          },
+          {
+            "items": [
+              "Cost: about $10 to $15 for crepe paper, floral wire, tape and ribbon \u2014 less if you already own scissors",
+              "Time: about an hour for a bouquet of seven to nine flowers",
+              "Skill level: true beginner \u2014 the paper does the pretty work for you",
+              "Best for: spring mantels, dining tables, gifts, Easter and Mother's Day"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "One more thing in their favour: every flower comes out a little different, and that is the whole point \u2014 a handmade bouquet should look handmade, not factory-perfect."
+          }
+        ],
+        "heading": "Why Crepe Paper Spring Flower Bouquets Work So Well"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "You need very little, and most of it is in one aisle of a craft shop. Buy crepe paper in pastel shades \u2014 pink, lavender and yellow are the classic spring mix \u2014 and check the paper is the stretchy kind sold in rolls, not flat tissue paper. Floral wire gives the stems their shape, and green floral tape hides the joins and holds everything together."
+          },
+          {
+            "t": "h3",
+            "text": "The supply list"
+          },
+          {
+            "items": [
+              "Crepe paper in pastel colours \u2014 pink, lavender and yellow, plus green for the leaves",
+              "Floral wire, about 18 gauge \u2014 one stem per flower",
+              "Scissors \u2014 sharp ones, so the paper cuts cleanly",
+              "Floral tape, green \u2014 for wrapping stems and hiding wire",
+              "Green crepe paper \u2014 for the leaves",
+              "Ribbon, cream or white \u2014 for tying the finished bouquet",
+              "Extras: a simple petal template cut from card, a pencil, and a glass vase"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "If you don't own a petal template, draw one yourself \u2014 a simple teardrop shape about 6 cm long works for tulips, and a rounder shape suits the yellow flowers. Cut the template from thin card so you can trace around it again and again. The wire matters more than it looks: too thin and the stems flop, too thick and they are hard to bend into a bouquet. 18 gauge is the sweet spot for a hand-tied bunch."
+          }
+        ],
+        "heading": "What You Need for a Crepe Paper Spring Flower Bouquet"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Start by picking your colours. Lay out the crepe paper rolls and choose three shades for the flowers \u2014 we used pink for the tulips, lavender for the blossoms and yellow for the small round flowers \u2014 plus green for the leaves. Place the petal template on the paper and trace around it with a pencil, keeping the grain of the crepe paper running from the base of the petal to the tip. That direction matters: the paper stretches across the grain, so a petal cut the right way cups naturally when you pull it."
+          },
+          {
+            "t": "h3",
+            "text": "How many petals to cut"
+          },
+          {
+            "t": "p",
+            "text": "A tulip needs five or six petals, a lavender blossom needs three or four small ones, and the yellow flowers need five round petals each. For a bouquet of nine flowers, plan on cutting about forty-five petals in total \u2014 it sounds like a lot, but once the template is on the paper you can stack two or three layers and cut them all at once. Keep the cut petals in little piles by colour so you can grab what you need without hunting through a mixed heap."
+          },
+          {
+            "items": [
+              "Trace the template onto the crepe paper, grain running base to tip",
+              "Cut five or six petals per tulip, three or four per lavender blossom, five per yellow flower",
+              "Stack two or three layers of paper and cut them together to save time",
+              "Sort the cut petals into piles by colour, ready for shaping"
+            ],
+            "t": "ol"
+          },
+          {
+            "t": "p",
+            "text": "Don't worry if the petals aren't identical. Slightly different sizes make the finished flowers look more natural, and the shaping in the next step hides any wobbly edges."
+          }
+        ],
+        "heading": "Step 1: Cut the Petals for Your Crepe Paper Spring Flower Bouquet"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "This is the step that turns flat paper into a flower. Hold a petal between your thumbs and forefingers and pull gently across the grain \u2014 the crepe paper stretches and cups into a soft bowl shape. For tulip petals, stretch the middle and leave the tip a little flatter; for the yellow flowers, cup the whole petal and curl the top edge back with your thumb. Work slowly: a gentle pull gives a smooth curve, a hard yank tears the paper."
+          },
+          {
+            "t": "h3",
+            "text": "Shaping tips that make the difference"
+          },
+          {
+            "items": [
+              "Stretch across the grain, not along it \u2014 that is where the paper gives",
+              "Cup tulip petals in the middle and keep the tips soft and slightly pointed",
+              "Curl the top edge of each petal back over your thumb for a natural opening",
+              "If a petal tears, don't bin it \u2014 a torn edge looks like a real petal that has been nibbled"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "Shape all your petals before you start building flowers. It takes about ten minutes for a full bouquet, and having a pile of ready-shaped petals in front of you makes the next step flow \u2014 you can pick up a petal, wrap it, and reach for the next one without stopping to shape each time."
+          }
+        ],
+        "heading": "Step 2: Stretch and Shape Each Petal"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Take a length of floral wire and bend the top into a small loop \u2014 this is the centre the petals wrap around. Hold the first petal against the wire with the cupped side facing out, then add the next petal slightly overlapping the first, working your way around the stem. Five or six petals make a full tulip; fewer make a slim bud, which is lovely mixed in with the open flowers."
+          },
+          {
+            "t": "h3",
+            "text": "Wrapping the stem and adding the leaf"
+          },
+          {
+            "t": "p",
+            "text": "Once the petals sit the way you like them, pinch the base of the flower tightly around the wire and wrap it with green floral tape, pulling the tape as you wind it so it sticks to itself. Wind the tape down the wire to cover the whole stem, then tuck a green crepe paper leaf against the stem and tape over its base to hold it in place. One leaf per flower is plenty \u2014 too many leaves hide the flowers."
+          },
+          {
+            "items": [
+              "Bend a small loop in the top of the wire for the flower centre",
+              "Layer five or six petals around the wire, overlapping slightly",
+              "Pinch the base tight and wrap with floral tape, pulling as you wind",
+              "Tape a green leaf to the stem and wind the tape down to cover the wire"
+            ],
+            "t": "ol"
+          },
+          {
+            "t": "p",
+            "text": "Repeat the same four moves for each flower, changing the colours as you go. A good mix is four pink tulips, three lavender blossoms and two yellow flowers \u2014 nine stems in total, which makes a full, balanced bouquet without feeling crowded. Stand each finished flower in a glass as you go so the petals don't get squashed."
+          }
+        ],
+        "heading": "Steps 3 and 4: Layer, Tape and Add Leaves to Your Crepe Paper Spring Flower Bouquet"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "A paper bouquet earns its keep in the spots where fresh flowers usually sit \u2014 and a few where they can't. On the dining table it brightens every meal without dropping petals into the food; on a mantel it fills the gap between the candles; on a bedside table it adds colour without needing a vase of water next to your phone charger. The pastel colours suit spring, but swap pink for deep red and the same bouquet works for Valentine's Day."
+          },
+          {
+            "t": "h3",
+            "text": "Gift ideas that cost almost nothing"
+          },
+          {
+            "items": [
+              "Mother's Day: a pink and lavender bouquet in a glass vase, tied with cream ribbon",
+              "Birthdays: a bouquet in the person's favourite colour, wrapped in tissue with a ribbon",
+              "Easter: a small bunch of yellow and lavender flowers tucked into a basket",
+              "Housewarming: a bouquet plus a handwritten card, ready to use on day one"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "Style it simply. The bouquet is the decoration, so it doesn't need much around it \u2014 a glass vase, a cream ribbon and a bright windowsill is a complete little scene. And because the flowers never wilt, you can make them weeks before the party and forget about them until the day."
+          }
+        ],
+        "heading": "Styling and Uses for Your Crepe Paper Spring Flower Bouquet"
+      },
+      {
+        "blocks": [
+          {
+            "t": "p",
+            "text": "Crepe paper flowers are sturdy once they are taped, but they aren't fresh flowers \u2014 treat them gently and they will last for months. Keep the bouquet out of direct sun, which fades pastel paper in a few weeks, and out of damp rooms, which makes the paper go limp. A quick dust with a soft brush or a gentle puff of air is all the cleaning it needs."
+          },
+          {
+            "t": "h3",
+            "text": "Easy ways to make it your own"
+          },
+          {
+            "items": [
+              "Different flowers: try roses by rolling the petals into a spiral, or daisies with long thin petals",
+              "Bigger bouquet: make twelve or fifteen flowers and tie them in two bunches for a fuller look",
+              "Coloured ribbon: swap the cream ribbon for sage green or dusty pink to match the room",
+              "Dried lavender: tuck a few real dried sprigs between the paper flowers for scent"
+            ],
+            "t": "ul"
+          },
+          {
+            "t": "p",
+            "text": "If a petal gets crushed, pull it off and tape a fresh one in its place \u2014 the repair takes two minutes and nobody will ever spot it. And if a stem bends, straighten it gently by rolling it between your palms."
+          }
+        ],
+        "heading": "Care and Variations for Your Crepe Paper Spring Flower Bouquet"
+      }
+    ],
+    "slug": "crepe-paper-spring-flower-bouquet",
+    "subcategory": "Paper Crafts",
+    "title": "Crepe Paper Spring Flower Bouquet: Make a Pastel Bouquet That Lasts All Season",
+    "to": "#275E7E",
+    "video": "crepe-paper-spring-flower-bouquet"
+  }),
   P({
     "bannerTitle": "Floral Clay Trinket Dishes",
     "category": "diy-crafts",
